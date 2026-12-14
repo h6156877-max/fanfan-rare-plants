@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fanfan Rare Plants — Direct-Source Rare Succulents, Haworthia & Caudex Catalog</title>
+  <meta name="description" content="20-acre (120-mu), 14-year direct-source succulent greenhouse in China. CITES-free rare Haworthia, Dioscorea Caudex & handmade ceramic planters. Official Phytosanitary Certificate, live name-card greenhouse video before payment, fast reliable shipping to USA, Southeast Asia & South Korea.">
+  <style>
+    :root {
+      --forest: #143326;
+      --forest-deep: #0d2219;
+      --sage: #2d5a45;
+      --cream: #faf8f4;
+      --paper: #ffffff;
+      --stone: #ece7de;
+      --clay: #b86b43;
+      --clay-hover: #9d5733;
+      --ink: #1a211d;
+      --muted: #5a665f;
+      --wa: #1f8a4c;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(17, 36, 27, 0.08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", "PingFang SC", "Noto Sans KR", sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; cursor: pointer; }
+
+    /* Top Navigation */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(250, 248, 244, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--stone);
+    }
+    .topbar-inner {
+      max-width: 1240px; margin: 0 auto; padding: 12px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 700; font-size: 18px; letter-spacing: -0.02em; color: var(--forest);
+    }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--forest), var(--sage));
+      color: #f4efe4; display: grid; place-items: center; font-size: 18px;
+      box-shadow: 0 4px 12px rgba(20, 51, 38, 0.25);
+    }
+    .brand small {
+      display: block; font-size: 11px; font-weight: 500; color: var(--muted); letter-spacing: 0.03em;
+    }
+    .nav-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .lang-switch {
+      display: inline-flex; background: var(--stone); padding: 3px; border-radius: 999px;
+    }
+    .lang-btn {
+      border: 0; background: transparent; color: var(--muted);
+      padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 600;
+    }
+    .lang-btn.active { background: var(--paper); color: var(--forest); box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    .bag-btn {
+      border: 0; background: var(--forest); color: #fff;
+      padding: 9px 16px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      display: inline-flex; align-items: center; gap: 8px;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .bag-btn:hover { background: var(--sage); transform: translateY(-1px); }
+    .bag-count {
+      background: var(--clay); color: #fff; min-width: 22px; height: 22px;
+      border-radius: 999px; display: inline-grid; place-items: center;
+      font-size: 12px; font-weight: 700; padding: 0 6px;
+    }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at 85% 20%, #244f3b 0%, var(--forest) 45%, var(--forest-deep) 100%);
+      color: #f7f4ec;
+      padding: 44px 20px 52px;
+    }
+    .hero-inner {
+      max-width: 1240px; margin: 0 auto;
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center;
+    }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.18);
+      padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      letter-spacing: 0.04em; color: #e2dfd5; margin-bottom: 16px;
+    }
+    .hero h1 {
+      margin: 0 0 14px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(28px, 4.1vw, 46px);
+      line-height: 1.14; font-weight: 700; letter-spacing: -0.02em;
+    }
+    .hero p {
+      margin: 0 0 22px; color: #d5e0d9; font-size: 15.5px; max-width: 580px;
+    }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+    .btn-primary {
+      background: var(--clay); color: #fff; border: 0;
+      padding: 13px 22px; border-radius: 999px; font-weight: 600; font-size: 14.5px;
+      display: inline-flex; align-items: center; gap: 8px;
+      box-shadow: 0 8px 20px rgba(184, 107, 67, 0.35);
+      transition: background 0.15s, transform 0.15s;
+    }
+    .btn-primary:hover { background: var(--clay-hover); transform: translateY(-1px); }
+    .btn-ghost {
+      background: rgba(255,255,255,0.1); color: #fff;
+      border: 1px solid rgba(255,255,255,0.28);
+      padding: 13px 20px; border-radius: 999px; font-weight: 600; font-size: 14.5px;
+      display: inline-flex; align-items: center; gap: 8px;
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,0.18); }
+    .stats-row {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px;
+    }
+    .stat-box {
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px; padding: 12px;
+    }
+    .stat-box strong { display: block; font-size: 18px; color: #fff; }
+    .stat-box span { font-size: 11.5px; color: #c4d3ca; }
+    .hero-collage {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+    }
+    .hero-shot {
+      aspect-ratio: 1 / 1; border-radius: 18px; overflow: hidden;
+      border: 2px solid rgba(255,255,255,0.14);
+      box-shadow: 0 14px 32px rgba(0,0,0,0.28);
+      background: #1b3f2f;
+    }
+    .hero-shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* Trust Bar */
+    .trust-wrap { max-width: 1240px; margin: -22px auto 0; padding: 0 20px; position: relative; z-index: 5; }
+    .trust-grid {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;
+    }
+    .trust-card {
+      background: var(--paper); border: 1px solid var(--stone); border-radius: 14px;
+      padding: 15px 16px; box-shadow: var(--shadow);
+    }
+    .trust-card .t-title { font-weight: 700; font-size: 13.5px; color: var(--forest); margin-bottom: 4px; }
+    .trust-card .t-desc { font-size: 12px; color: var(--muted); }
+
+    /* Main Catalog */
+    .container { max-width: 1240px; margin: 0 auto; padding: 34px 20px 64px; }
+    .section-head {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
+      gap: 16px; margin-bottom: 20px;
+    }
+    .section-head h2 {
+      margin: 0; font-family: Georgia, serif; font-size: 28px; color: var(--forest);
+    }
+    .section-head p { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+    .controls {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; margin-bottom: 22px;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tab {
+      border: 1px solid var(--stone); background: var(--paper); color: var(--ink);
+      padding: 9px 15px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      transition: all 0.15s;
+    }
+    .tab.active { background: var(--forest); color: #fff; border-color: var(--forest); }
+    .search-box {
+      flex: 1; min-width: 220px; max-width: 340px;
+      position: relative;
+    }
+    .search-box input {
+      width: 100%; padding: 10px 14px; border-radius: 999px;
+      border: 1px solid #d8d1c5; background: var(--paper); font-size: 13.5px;
+      outline: none;
+    }
+    .search-box input:focus { border-color: var(--forest); box-shadow: 0 0 0 3px rgba(20,51,38,0.1); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--paper); border: 1px solid var(--stone); border-radius: var(--radius);
+      overflow: hidden; display: flex; flex-direction: column;
+      box-shadow: 0 4px 16px rgba(17, 36, 27, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(17, 36, 27, 0.1); }
+    .card-media {
+      position: relative; aspect-ratio: 1 / 1; background: #eee9e0; overflow: hidden; cursor: pointer;
+    }
+    .card-media img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      transition: transform 0.35s ease;
+    }
+    .card:hover .card-media img { transform: scale(1.04); }
+    .sku-badge {
+      position: absolute; top: 10px; left: 10px;
+      background: rgba(13, 34, 25, 0.84); color: #fff;
+      padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    .photo-badge {
+      position: absolute; bottom: 10px; right: 10px;
+      background: rgba(255,255,255,0.92); color: var(--forest);
+      padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700;
+    }
+    .card-body { padding: 14px 15px 15px; display: flex; flex-direction: column; flex: 1; }
+    .card-title {
+      font-weight: 700; font-size: 15px; color: var(--forest); margin: 0 0 6px;
+      line-height: 1.3; cursor: pointer;
+    }
+    .card-cn { font-size: 12px; color: var(--muted); margin: -2px 0 8px; display: none; }
+    body.show-cn .card-cn { display: block; }
+    .traits { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
+    .trait {
+      background: #eef4f0; color: var(--sage);
+      padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 600;
+    }
+    .price-note {
+      font-size: 12px; color: var(--clay); font-weight: 700;
+      margin-top: auto; margin-bottom: 10px;
+    }
+    .card-actions { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+    .btn-add {
+      border: 1.5px solid var(--forest); background: var(--paper); color: var(--forest);
+      padding: 9px 10px; border-radius: 10px; font-size: 12.5px; font-weight: 700;
+      transition: all 0.15s;
+    }
+    .btn-add:hover, .btn-add.in-bag { background: var(--forest); color: #fff; }
+    .btn-wa-sm {
+      border: 0; background: #e8f5ee; color: var(--wa);
+      padding: 9px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .btn-wa-sm:hover { background: var(--wa); color: #fff; }
+
+    /* How It Works & Wholesale Banner */
+    .steps-section {
+      margin-top: 54px; background: var(--paper); border: 1px solid var(--stone);
+      border-radius: 22px; padding: 30px 26px; box-shadow: var(--shadow);
+    }
+    .steps-grid {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 18px;
+    }
+    .step-card { background: var(--cream); border-radius: 14px; padding: 16px; }
+    .step-num {
+      width: 28px; height: 28px; border-radius: 999px; background: var(--forest); color: #fff;
+      display: inline-grid; place-items: center; font-size: 13px; font-weight: 700; margin-bottom: 8px;
+    }
+    .step-card h4 { margin: 0 0 6px; font-size: 14.5px; color: var(--forest); }
+    .step-card p { margin: 0; font-size: 12.5px; color: var(--muted); }
+
+    .wholesale-banner {
+      margin-top: 26px; border-radius: 22px; padding: 28px 26px;
+      background: linear-gradient(120deg, #1b4030, #112a1f); color: #f6f3eb;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px;
+    }
+    .wholesale-banner h3 { margin: 0 0 6px; font-family: Georgia, serif; font-size: 24px; }
+    .wholesale-banner p { margin: 0; color: #cfe0d6; font-size: 14px; max-width: 680px; }
+
+    /* Lightbox Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 60; background: rgba(10, 20, 15, 0.72);
+      display: none; align-items: center; justify-content: center; padding: 18px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--paper); border-radius: 20px; max-width: 860px; width: 100%;
+      max-height: 92vh; overflow-y: auto; display: grid; grid-template-columns: 1.05fr 0.95fr;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.35); position: relative;
+    }
+    .modal-close {
+      position: absolute; top: 12px; right: 12px; z-index: 2;
+      width: 36px; height: 36px; border-radius: 999px; border: 0;
+      background: rgba(255,255,255,0.92); color: var(--ink); font-size: 20px; font-weight: 700;
+    }
+    .modal-gallery { background: #141a17; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+    .modal-main-img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; }
+    .modal-thumbs { display: flex; gap: 8px; overflow-x: auto; }
+    .modal-thumbs img {
+      width: 64px; height: 64px; object-fit: cover; border-radius: 8px; cursor: pointer;
+      opacity: 0.65; border: 2px solid transparent;
+    }
+    .modal-thumbs img.active { opacity: 1; border-color: var(--clay); }
+    .modal-info { padding: 24px 22px; display: flex; flex-direction: column; gap: 12px; }
+    .modal-info h3 { margin: 0; font-family: Georgia, serif; font-size: 22px; color: var(--forest); }
+
+    /* Slide-over Bag Drawer */
+    .drawer-backdrop {
+      position: fixed; inset: 0; z-index: 70; background: rgba(10, 20, 15, 0.56);
+      display: none; justify-content: flex-end;
+    }
+    .drawer-backdrop.open { display: flex; }
+    .drawer {
+      width: min(440px, 100vw); height: 100%; background: var(--paper);
+      display: flex; flex-direction: column; box-shadow: -12px 0 36px rgba(0,0,0,0.22);
+    }
+    .drawer-head {
+      padding: 18px 20px; border-bottom: 1px solid var(--stone);
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .drawer-head h3 { margin: 0; color: var(--forest); font-size: 18px; }
+    .drawer-body { padding: 16px 20px; overflow-y: auto; flex: 1; }
+    .bag-item {
+      display: flex; gap: 12px; align-items: center; padding: 10px 0;
+      border-bottom: 1px solid var(--stone);
+    }
+    .bag-item img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; }
+    .bag-item-meta { flex: 1; min-width: 0; }
+    .bag-item-meta strong { display: block; font-size: 13.5px; color: var(--forest); }
+    .bag-item-meta small { color: var(--muted); font-size: 12px; }
+    .rm-btn { border: 0; background: transparent; color: #9a4a3a; font-size: 12px; font-weight: 700; }
+    .form-box { margin-top: 16px; display: grid; gap: 10px; }
+    .form-box label { display: grid; gap: 4px; font-size: 12px; font-weight: 600; color: var(--forest); }
+    .form-box input, .form-box select {
+      padding: 10px 12px; border: 1px solid #d6cfc3; border-radius: 10px; font-size: 13.5px;
+      background: var(--cream);
+    }
+    .drawer-foot {
+      padding: 16px 20px; border-top: 1px solid var(--stone); background: var(--cream);
+      display: grid; gap: 8px;
+    }
+    .btn-wa-full {
+      border: 0; background: var(--wa); color: #fff; padding: 12px; border-radius: 12px;
+      font-weight: 700; font-size: 14px; text-align: center;
+    }
+    .btn-tt-full {
+      border: 1.5px solid var(--forest); background: var(--paper); color: var(--forest);
+      padding: 11px; border-radius: 12px; font-weight: 700; font-size: 13.5px; text-align: center;
+    }
+    .btn-copy-full {
+      border: 0; background: var(--stone); color: var(--ink);
+      padding: 10px; border-radius: 12px; font-weight: 600; font-size: 13px; text-align: center;
+    }
+    .pay-hint {
+      font-size: 11.5px; color: var(--muted); text-align: center; line-height: 1.45;
+    }
+    .toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
+      background: var(--forest-deep); color: #fff; padding: 11px 18px; border-radius: 999px;
+      font-size: 13px; font-weight: 600; z-index: 90; display: none;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.3);
+    }
+    footer {
+      border-top: 1px solid var(--stone); padding: 26px 20px 44px; text-align: center;
+      color: var(--muted); font-size: 12.5px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .trust-grid, .steps-grid { grid-template-columns: 1fr 1fr; }
+      .stats-row { grid-template-columns: 1fr 1fr; }
+      .modal { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      .trust-grid, .steps-grid { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: 1fr 1fr; gap: 11px; }
+      .card-body { padding: 10px; }
+      .card-title { font-size: 13.5px; }
+      .card-actions { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">🌿</span>
+        <span>Fanfan Rare Plants<small id="brand-sub">20-Acre Direct Greenhouse · China</small></span>
+      </a>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="zh">中文</button>
+          <button class="lang-btn" data-lang="ko">한국어</button>
+        </div>
+        <button class="bag-btn" id="open-bag-btn">
+          <span id="bag-label">Order Bag</span>
+          <span class="bag-count" id="bag-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-eyebrow" id="hero-eyebrow">DIRECT FROM OUR 20-ACRE (120-MU) NURSERY · 14 YEARS EXPERIENCE</div>
+        <h1 id="hero-title">Rare Haworthia, Caudex & Collector Succulents — Direct From Our Greenhouse</h1>
+        <p id="hero-desc">Zero middlemen. Every specimen is 100% nursery-grown, CITES-free, and shipped bare-root with an official Phytosanitary Certificate. Before you pay a cent, we film a real-time greenhouse video with your name card beside your exact plants.</p>
+        <div class="hero-ctas">
+          <a class="btn-primary" href="#catalog" id="cta-browse">Browse 60 Available Specimens ↓</a>
+          <a class="btn-ghost" href="https://wa.me/8617276619576" target="_blank" rel="noopener" id="cta-wa">💬 WhatsApp: +86 172 7661 9576</a>
+        </div>
+        <div class="stats-row">
+          <div class="stat-box"><strong>20 Acres</strong><span id="stat-1">120-Mu Source Nursery</span></div>
+          <div class="stat-box"><strong>14 Years</strong><span id="stat-2">Growing Experience</span></div>
+          <div class="stat-box"><strong>≤12 Plants</strong><span id="stat-3">USA No USDA Permit</span></div>
+          <div class="stat-box"><strong>100% Live</strong><span id="stat-4">Name-Card Video Proof</span></div>
+        </div>
+      </div>
+      <div class="hero-collage">
+        <div class="hero-shot"><img src="img/p_10938_1.webp" alt="Fanfan Rare Plants Greenhouse Specimen" loading="eager"></div>
+<div class="hero-shot"><img src="img/p_10937_1.webp" alt="Fanfan Rare Plants Greenhouse Specimen" loading="eager"></div>
+<div class="hero-shot"><img src="img/p_10936_1.webp" alt="Fanfan Rare Plants Greenhouse Specimen" loading="eager"></div>
+<div class="hero-shot"><img src="img/p_10935_1.webp" alt="Fanfan Rare Plants Greenhouse Specimen" loading="eager"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-wrap">
+    <div class="trust-grid">
+      <div class="trust-card">
+        <div class="t-title" id="t1-title">✅ Official Phytosanitary Cert</div>
+        <div class="t-desc" id="t1-desc">100% nursery-grown & CITES-free specimens prepared for smooth customs clearance.</div>
+      </div>
+      <div class="trust-card">
+        <div class="t-title" id="t2-title">🎥 Real-Time Video Before Payment</div>
+        <div class="t-desc" id="t2-desc">We place your name card beside your selected plants and film live in our greenhouse.</div>
+      </div>
+      <div class="trust-card">
+        <div class="t-title" id="t3-title">📦 Fast, Reliable Shipping</div>
+        <div class="t-desc" id="t3-desc">Proven bare-root protective packing to USA, Singapore, Malaysia, Thailand, Philippines & South Korea.</div>
+      </div>
+      <div class="trust-card">
+        <div class="t-title" id="t4-title">💳 Safe PayPal Invoice & Wise</div>
+        <div class="t-desc" id="t4-desc">Pay by Credit Card or PayPal Invoice (with Buyer Protection) for retail, or Wise / Bank Transfer for wholesale.</div>
+      </div>
+    </div>
+  </div>
+
+  <main class="container" id="catalog">
+    <div class="section-head">
+      <div>
+        <h2 id="cat-heading">Available Greenhouse Specimens</h2>
+        <p id="cat-sub">Tap any plant to view all photos. Add your favorites to the Order Bag to request a quick quote & live greenhouse video. Updated 2026-12-14 20:34.</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="tabs" id="cat-tabs">
+        <button class="tab active" data-cat="all">All (<span id="cnt-all">0</span>)</button>
+        <button class="tab" data-cat="haworthia">Haworthia & Truncata (<span id="cnt-haworthia">0</span>)</button>
+        <button class="tab" data-cat="caudex">Caudex & Dioscorea (<span id="cnt-caudex">0</span>)</button>
+        <button class="tab" data-cat="succulents">Rare Succulents (<span id="cnt-succulents">0</span>)</button>
+        <button class="tab" data-cat="planters" id="tab-planters" style="display:none">Ceramic Planters (<span id="cnt-planters">0</span>)</button>
+      </div>
+      <div class="search-box">
+        <input id="search-input" type="search" placeholder="Search SKU (e.g. FF-10938), Haworthia, Caudex...">
+      </div>
+    </div>
+
+    <div class="grid" id="product-grid"></div>
+
+    <section class="steps-section">
+      <h2 style="margin:0;font-family:Georgia,serif;color:var(--forest);font-size:24px;" id="how-title">How Ordering Works (Zero Risk)</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h4 id="s1-t">Pick Your SKUs</h4>
+          <p id="s1-d">Add one or multiple specimens to your Order Bag and send your list via WhatsApp or TikTok DM (@hua.liu91).</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h4 id="s2-t">Live Name-Card Video</h4>
+          <p id="s2-d">We confirm exact farm-gate pricing + shipping for your country and film a live clip with your name card beside the plants.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h4 id="s3-t">PayPal Invoice / Wise</h4>
+          <p id="s3-d">Only pay after approving the video. Retail buyers can pay via PayPal Invoice (Visa/Mastercard accepted) with Buyer Protection.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h4 id="s4-t">Phyto Cert & Tracking</h4>
+          <p id="s4-d">Roots are cleaned, air-dried, packed securely with official Phytosanitary Certificate, and shipped with full tracking.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wholesale-banner">
+      <div>
+        <h3 id="ws-title">Plant Shop, Live Seller or Wholesale Buyer?</h3>
+        <p id="ws-desc">We supply overseas plant shops & TikTok live sellers across the USA, Southeast Asia & South Korea directly from our 20-acre (120-mu) nursery — zero middlemen, mixed wholesale boxes available, plus zero-quarantine handmade ceramic planters.</p>
+      </div>
+      <a class="btn-primary" href="https://wa.me/8617276619576?text=Hi%20Fanfan!%20I%27m%20interested%20in%20wholesale%20%2F%20live-seller%20pricing%20for%20rare%20succulents%20and%20planters." target="_blank" rel="noopener" id="ws-btn">Request Wholesale Sheet on WhatsApp →</a>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Fanfan Rare Plants</strong> · 20-Acre (120-Mu) Direct-Source Nursery in China · 14 Years Experience<br>
+    WhatsApp: <a href="https://wa.me/8617276619576" target="_blank" style="text-decoration:underline">+86 172 7661 9576</a> ·
+    TikTok: <a href="https://www.tiktok.com/@hua.liu91" target="_blank" style="text-decoration:underline">@hua.liu91</a> ·
+    YouTube: <a href="https://www.youtube.com/channel/UCHivTbSCTJfZQ1RMrbm_l4A" target="_blank" style="text-decoration:underline">Fanfan Rare Plants</a>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="detail-modal">
+    <div class="modal">
+      <button class="modal-close" id="close-modal">×</button>
+      <div class="modal-gallery">
+        <img class="modal-main-img" id="modal-main-img" src="" alt="">
+        <div class="modal-thumbs" id="modal-thumbs"></div>
+      </div>
+      <div class="modal-info">
+        <div style="font-size:12px;font-weight:700;color:var(--clay)" id="modal-sku"></div>
+        <h3 id="modal-title"></h3>
+        <div style="font-size:13px;color:var(--muted)" id="modal-cn"></div>
+        <div class="traits" id="modal-traits"></div>
+        <p style="margin:0;font-size:13.5px;color:var(--muted)" id="modal-sub"></p>
+        <div style="background:var(--cream);padding:12px;border-radius:12px;font-size:12.5px;color:var(--forest)">
+          <strong>Zero-Risk Guarantee:</strong> Before you pay, we film a real-time greenhouse clip with your name card next to this exact specimen. Official Phytosanitary Certificate included. USA orders ≤12 plants require no USDA import permit.
+        </div>
+        <div style="display:grid;gap:8px;margin-top:auto">
+          <button class="btn-primary" style="justify-content:center" id="modal-add-btn">+ Add to Order Bag</button>
+          <a class="btn-wa-full" id="modal-wa-btn" href="#" target="_blank" rel="noopener">Order This Plant on WhatsApp →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order Bag Drawer -->
+  <div class="drawer-backdrop" id="bag-drawer">
+    <div class="drawer">
+      <div class="drawer-head">
+        <h3 id="drawer-title">Your Plant Order Bag</h3>
+        <button style="border:0;background:transparent;font-size:24px" id="close-drawer">×</button>
+      </div>
+      <div class="drawer-body">
+        <div id="bag-items"></div>
+        <div class="form-box">
+          <label>Your Name (for your greenhouse name-card video)
+            <input id="buyer-name" placeholder="e.g. Jack">
+          </label>
+          <label>Destination Country
+            <select id="buyer-country">
+              <option value="USA">United States (≤12 plants no USDA permit)</option>
+              <option value="Singapore">Singapore</option>
+              <option value="Malaysia">Malaysia</option>
+              <option value="Thailand">Thailand</option>
+              <option value="Philippines">Philippines</option>
+              <option value="South Korea">South Korea (한국)</option>
+              <option value="Other">Other Country</option>
+            </select>
+          </label>
+          <label>Buyer Type
+            <select id="buyer-type">
+              <option value="Personal Collector (Retail)">Personal Collector (Retail)</option>
+              <option value="Plant Shop / Live Seller (Wholesale)">Plant Shop / Live Seller (Wholesale)</option>
+            </select>
+          </label>
+          <label>Preferred Payment / Notes (Optional)
+            <input id="buyer-note" placeholder="e.g. PayPal Invoice / ask about ceramic pots">
+          </label>
+        </div>
+      </div>
+      <div class="drawer-foot">
+        <button class="btn-wa-full" id="checkout-wa">🟢 Send Order on WhatsApp (Fastest)</button>
+        <button class="btn-tt-full" id="checkout-tt">⚫ No WhatsApp? Copy Order & Open TikTok DM (@hua.liu91)</button>
+        <button class="btn-copy-full" id="checkout-copy">📋 Copy Order Ticket</button>
+        <div class="pay-hint">Payment via <strong>PayPal Invoice</strong> (Credit Card / Buyer Protection) or <strong>Wise</strong> — only after you approve your live greenhouse video!</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const DATA = {"brand": "Fanfan Rare Plants", "generated_at": "2026-12-14 20:34", "whatsapp_base": "https://wa.me/8617276619576", "whatsapp_display": "+86 172 7661 9576", "tiktok_handle": "@hua.liu91", "tiktok_url": "https://www.tiktok.com/@hua.liu91", "youtube_url": "https://www.youtube.com/channel/UCHivTbSCTJfZQ1RMrbm_l4A", "counts": {"all": 60, "haworthia": 36, "caudex": 14, "succulents": 10, "planters": 0}, "items": [{"id": 10938, "sku": "FF-10938", "cat": "haworthia", "title": "Crystal Clear-Window Haworthia Cooperi", "cn_name": "十二卷实生玉露多肉植物，实生大窗薄皮透窗", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Crystal Window"], "updated": "2026-12-14", "images": ["img/p_10938_1.webp", "img/p_10938_2.webp", "img/p_10938_3.webp"]}, {"id": 10937, "sku": "FF-10937", "cat": "haworthia", "title": "Clear-Window Ciliated Haworthia Cooperi", "cn_name": "十二卷实生玉露多肉植物，大窗浓毛实生玉露，，浓毛", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Crystal Window", "Dense Cilia"], "updated": "2026-12-14", "images": ["img/p_10937_1.webp", "img/p_10937_2.webp", "img/p_10937_3.webp"]}, {"id": 10936, "sku": "FF-10936", "cat": "haworthia", "title": "Clear-Window Ciliated Haworthia Cooperi", "cn_name": "十二卷实生玉露多肉植物，薄皮实生针管毛，透窗，状态很", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Crystal Window", "Dense Cilia"], "updated": "2026-12-14", "images": ["img/p_10936_1.webp", "img/p_10936_2.webp", "img/p_10936_3.webp"]}, {"id": 10935, "sku": "FF-10935", "cat": "haworthia", "title": "Haworthia 'Meiji' Retusa Specimen", "cn_name": "美吉寿 十二卷多肉植物  浅墨品种", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Nursery-Grown", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10935_1.webp", "img/p_10935_2.webp", "img/p_10935_3.webp"]}, {"id": 10934, "sku": "FF-10934", "cat": "haworthia", "title": "Jade-Window Haworthia Maughanii", "cn_name": "莹石万象 无纹糯窗品种 小苗3cm 可以", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 3 cm", "traits": ["Crystal Window", "3 cm", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10934_1.webp", "img/p_10934_2.webp", "img/p_10934_3.webp"]}, {"id": 10930, "sku": "FF-10930", "cat": "haworthia", "title": "Seed-Grown Haworthia Hybrid (Retusa / Picta)", "cn_name": "实生寿，德鲁白白百合x美吉群蛟", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Collector Size"], "updated": "2026-12-14", "images": ["img/p_10930_1.webp", "img/p_10930_2.webp", "img/p_10930_3.webp"]}, {"id": 10917, "sku": "FF-10917", "cat": "haworthia", "title": "Rare Collector Haworthia Specimen", "cn_name": "十二卷，白银实生12.131一物一拍，深海实生", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10917_1.webp", "img/p_10917_2.webp", "img/p_10917_3.webp"]}, {"id": 10916, "sku": "FF-10916", "cat": "haworthia", "title": "Rare Collector Haworthia Specimen", "cn_name": "十二卷，克里克特实生12.132一物一拍，自播实生", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10916_1.webp", "img/p_10916_2.webp", "img/p_10916_3.webp"]}, {"id": 10915, "sku": "FF-10915", "cat": "haworthia", "title": "Rare Collector Haworthia Specimen", "cn_name": "十二卷，克里克特实生12.133一物一拍，自播实生", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10915_1.webp", "img/p_10915_2.webp", "img/p_10915_3.webp"]}, {"id": 10914, "sku": "FF-10914", "cat": "haworthia", "title": "Collector Haworthia Truncata", "cn_name": "十二卷，玉扇12.135一物一拍", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["WYSIWYG Exact Plant", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10914_1.webp", "img/p_10914_2.webp", "img/p_10914_3.webp"]}, {"id": 10913, "sku": "FF-10913", "cat": "haworthia", "title": "Variegated Seed-Grown Haworthia Cooperi", "cn_name": "极上斑蓝光玉露锦，尺寸3厘米左右，实物如图，精品秒杀，所见即", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 3 cm", "traits": ["Variegated", "3 cm", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10913_1.webp", "img/p_10913_2.webp", "img/p_10913_3.webp"]}, {"id": 10912, "sku": "FF-10912", "cat": "haworthia", "title": "Variegated Seed-Grown Haworthia Cooperi", "cn_name": "极上斑蓝光玉露锦，尺寸4厘米左右，实物如图，精品秒杀，所见即", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 4 cm", "traits": ["Variegated", "4 cm", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10912_1.webp", "img/p_10912_2.webp", "img/p_10912_3.webp"]}, {"id": 10896, "sku": "FF-10896", "cat": "haworthia", "title": "Rare Collector Haworthia Specimen", "cn_name": "十二卷，克里克特实生12.121一物一拍，自播实生", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10896_1.webp", "img/p_10896_2.webp", "img/p_10896_3.webp"]}, {"id": 10894, "sku": "FF-10894", "cat": "haworthia", "title": "Variegated Seed-Grown Haworthia Hybrid (Retusa / Picta)", "cn_name": "十二卷，寿锦实生12.123一物一拍，自播实生", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated"], "updated": "2026-12-14", "images": ["img/p_10894_1.webp", "img/p_10894_2.webp", "img/p_10894_3.webp"]}, {"id": 10888, "sku": "FF-10888", "cat": "haworthia", "title": "Rare Gasteria Specimen", "cn_name": "多肉植物盆栽 鲨鱼掌 卧牛群 一物一图 实物拍摄11.260", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Nursery-Grown", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10888_1.webp", "img/p_10888_2.webp", "img/p_10888_3.webp"]}, {"id": 10885, "sku": "FF-10885", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "577号糊斑龙珠玉露锦 玉露锦 十二卷 多肉植物 一物一拍带", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 9 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-13", "images": ["img/p_10885_1.webp", "img/p_10885_2.webp", "img/p_10885_3.webp"]}, {"id": 10884, "sku": "FF-10884", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "亲指姬锦 万象 玉露锦，寿锦 瓦苇十二卷多肉植物一物一拍", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-13", "images": ["img/p_10884_1.webp", "img/p_10884_2.webp", "img/p_10884_3.webp"]}, {"id": 10883, "sku": "FF-10883", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "338号爱心寿锦一物一拍，根系好", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 9 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-14", "images": ["img/p_10883_1.webp", "img/p_10883_2.webp", "img/p_10883_3.webp"]}, {"id": 10874, "sku": "FF-10874", "cat": "haworthia", "title": "Rare Collector Haworthia Specimen", "cn_name": "十二卷，云窗康克12.111一物一拍，自播实生", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10874_1.webp", "img/p_10874_2.webp", "img/p_10874_3.webp"]}, {"id": 10873, "sku": "FF-10873", "cat": "haworthia", "title": "Rare Collector Haworthia Specimen", "cn_name": "十二卷，克里克特实生12.112一物一拍。自播实生", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10873_1.webp", "img/p_10873_2.webp", "img/p_10873_3.webp"]}, {"id": 10872, "sku": "FF-10872", "cat": "haworthia", "title": "Rare Collector Haworthia Specimen", "cn_name": "十二卷，克里克特实生12.113一物一拍，自播实生", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10872_1.webp", "img/p_10872_2.webp", "img/p_10872_3.webp"]}, {"id": 10862, "sku": "FF-10862", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "火凤凰克锦 瓦苇十二卷多肉植物 一物一拍服盆货", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 7 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-13", "images": ["img/p_10862_1.webp", "img/p_10862_2.webp", "img/p_10862_3.webp"]}, {"id": 10861, "sku": "FF-10861", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "46号糊斑冬之星座硬叶锦 十二卷多肉植物 一物一拍根子好", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 10 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-13", "images": ["img/p_10861_1.webp", "img/p_10861_2.webp", "img/p_10861_3.webp"]}, {"id": 10859, "sku": "FF-10859", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "202号冬之星座硬叶锦 十二卷多肉植物 一物一拍根子好", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 10 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-13", "images": ["img/p_10859_1.webp", "img/p_10859_2.webp", "img/p_10859_3.webp"]}, {"id": 10858, "sku": "FF-10858", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "577号冬之星座硬叶锦 十二卷多肉植物 一物一拍根子好", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 10 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-13", "images": ["img/p_10858_1.webp", "img/p_10858_2.webp", "img/p_10858_3.webp"]}, {"id": 10857, "sku": "FF-10857", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "85号亲指姬寿锦 瓦苇十二卷多肉植物 ，一物一拍一物一拍根子", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 5.3 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-14", "images": ["img/p_10857_1.webp", "img/p_10857_2.webp", "img/p_10857_3.webp"]}, {"id": 10856, "sku": "FF-10856", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "20号三仙变异锦 瓦苇十二卷锦 一物一拍根好", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 9 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-14", "images": ["img/p_10856_1.webp", "img/p_10856_2.webp", "img/p_10856_3.webp"]}, {"id": 10855, "sku": "FF-10855", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "69号水晶玉露锦 瓦苇十二卷多肉植物 一物一拍有根", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 9 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-14", "images": ["img/p_10855_1.webp", "img/p_10855_2.webp", "img/p_10855_3.webp"]}, {"id": 10854, "sku": "FF-10854", "cat": "haworthia", "title": "Variegated Collector Haworthia Truncata", "cn_name": "玉扇锦 瓦苇十二卷多肉植物 一物一拍 货", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 7 cm", "traits": ["WYSIWYG Exact Plant", "Variegated", "7 cm"], "updated": "2026-12-11", "images": ["img/p_10854_1.webp", "img/p_10854_2.webp", "img/p_10854_3.webp"]}, {"id": 10853, "sku": "FF-10853", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "冰沙糖锦 瓦苇十二卷多肉植物 卧牛 一物一拍", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 7 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-14", "images": ["img/p_10853_1.webp", "img/p_10853_2.webp", "img/p_10853_3.webp"]}, {"id": 10852, "sku": "FF-10852", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "裹般若锦 瓦苇十二卷多肉植物 卧牛 一物一拍", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 7 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-11", "images": ["img/p_10852_1.webp", "img/p_10852_2.webp", "img/p_10852_3.webp"]}, {"id": 10851, "sku": "FF-10851", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "白寡妇锦锦 瓦苇十二卷多肉植物 卧牛 一物一拍", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 7 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-11", "images": ["img/p_10851_1.webp", "img/p_10851_2.webp"]}, {"id": 10850, "sku": "FF-10850", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "霸王万象锦 瓦苇十二卷多肉植物 卧牛 一物一拍", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 9 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-14", "images": ["img/p_10850_1.webp", "img/p_10850_2.webp", "img/p_10850_3.webp"]}, {"id": 10847, "sku": "FF-10847", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "魔刺玉露锦 瓦苇十二卷多肉植物 卧牛 一物一拍", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 9 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-14", "images": ["img/p_10847_1.webp", "img/p_10847_2.webp", "img/p_10847_3.webp"]}, {"id": 10845, "sku": "FF-10845", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "泰姬陵青蟹 糊斑玉露锦 玉露锦 一物一拍货", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 7 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-14", "images": ["img/p_10845_1.webp", "img/p_10845_2.webp", "img/p_10845_3.webp"]}, {"id": 10844, "sku": "FF-10844", "cat": "haworthia", "title": "Variegated Jade-Window Haworthia Maughanii", "cn_name": "新糯阿寿 瓦苇 十二卷多肉植物 精品盆栽 一物一拍货不", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 7 cm", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "Variegated", "Crystal Window"], "updated": "2026-12-13", "images": ["img/p_10844_1.webp", "img/p_10844_2.webp", "img/p_10844_3.webp"]}, {"id": 10940, "sku": "FF-10940", "cat": "caudex", "title": "Rare Operculicarya-Type Caudex Specimen", "cn_name": "漆树 萝卜头 S-58 块根 多肉", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Nursery-Grown", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10940_1.webp", "img/p_10940_2.webp", "img/p_10940_3.webp"]}, {"id": 10939, "sku": "FF-10939", "cat": "caudex", "title": "Rare Dorstenia / Exotic Caudex Seedling", "cn_name": "椰子流桑 S-56 块根 多肉 实生", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10939_1.webp", "img/p_10939_2.webp", "img/p_10939_3.webp"]}, {"id": 10925, "sku": "FF-10925", "cat": "caudex", "title": "Seed-Grown Bottle-Trunk Caudex", "cn_name": "温莎小瓶杆 7颗  块根 实生 一物一拍", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "WYSIWYG Exact Plant", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10925_1.webp", "img/p_10925_2.webp", "img/p_10925_3.webp"]}, {"id": 10901, "sku": "FF-10901", "cat": "caudex", "title": "Avonia / Rare Mini Caudex Specimen", "cn_name": "块根植物韧锦，养了多年，，，品", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Variegated", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10901_1.webp", "img/p_10901_2.webp", "img/p_10901_3.webp"]}, {"id": 10869, "sku": "FF-10869", "cat": "caudex", "title": "Dioscorea Mexicana Caudex Specimen", "cn_name": "墨西哥龟甲龙，尺寸5.5，养定", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 5.5 cm", "traits": ["5.5 cm", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10869_1.webp", "img/p_10869_2.webp", "img/p_10869_3.webp"]}, {"id": 10868, "sku": "FF-10868", "cat": "caudex", "title": "Seed-Grown Adenium Caudex Specimen", "cn_name": "沙漠玫瑰 美花 自选 块根 多肉 实生", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10868_1.webp", "img/p_10868_2.webp", "img/p_10868_3.webp"]}, {"id": 10867, "sku": "FF-10867", "cat": "caudex", "title": "Nursery-Grown Rare Caudex Specimen", "cn_name": "迷你珊瑚油桐 C-1723 块根 多肉 实生", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Seed-Grown", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10867_1.webp", "img/p_10867_2.webp", "img/p_10867_3.webp"]}, {"id": 10866, "sku": "FF-10866", "cat": "caudex", "title": "Seed-Grown Adenium Caudex Specimen", "cn_name": "沙漠玫瑰 千娇 C-2893 土面以上59cm 块根 多肉", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 59 cm", "traits": ["59 cm", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10866_1.webp", "img/p_10866_2.webp", "img/p_10866_3.webp"]}, {"id": 10865, "sku": "FF-10865", "cat": "caudex", "title": "Avonia / Rare Mini Caudex Specimen", "cn_name": "韧锦 自选2颗 块根 多肉 带盆", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Variegated", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10865_1.webp", "img/p_10865_2.webp", "img/p_10865_3.webp"]}, {"id": 10834, "sku": "FF-10834", "cat": "caudex", "title": "Nursery-Grown Rare Caudex Specimen", "cn_name": "枯木杨奎块根植物，健康苗，叶片翠绿，根茎粗壮，货，透气", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Nursery-Grown", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10834_1.webp", "img/p_10834_2.webp", "img/p_10834_3.webp"]}, {"id": 10831, "sku": "FF-10831", "cat": "caudex", "title": "Nursery-Grown Rare Caudex Specimen", "cn_name": "西巴女王，块根植物，大颗多头", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Multi-Head", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10831_1.webp", "img/p_10831_2.webp", "img/p_10831_3.webp"]}, {"id": 10827, "sku": "FF-10827", "cat": "caudex", "title": "Nursery-Grown Rare Caudex Specimen", "cn_name": "枫叶苦瓜，蜗牛型枫叶苦瓜，块根植物", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["WYSIWYG Exact Plant", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10827_1.webp", "img/p_10827_2.webp", "img/p_10827_3.webp"]}, {"id": 10826, "sku": "FF-10826", "cat": "caudex", "title": "Seed-Grown Adenium Caudex Specimen", "cn_name": "双杆八爪哥斯拉 C-379 块根 多肉 沙漠玫瑰", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Nursery-Grown", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10826_1.webp", "img/p_10826_2.webp", "img/p_10826_3.webp"]}, {"id": 10814, "sku": "FF-10814", "cat": "caudex", "title": "Seed-Grown Adenium Caudex Specimen", "cn_name": "沙漠玫瑰 哥斯拉杂交 C-2592 带盆高26cm 块根 多", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate · Approx. size 26 cm", "traits": ["Seed-Grown", "26 cm", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10814_1.webp", "img/p_10814_2.webp", "img/p_10814_3.webp"]}, {"id": 10942, "sku": "FF-10942", "cat": "succulents", "title": "Rare Pelargonium Succulent Specimen", "cn_name": "盆栽羽叶洋葵零售", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Nursery-Grown", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10942_1.webp", "img/p_10942_2.webp", "img/p_10942_3.webp"]}, {"id": 10933, "sku": "FF-10933", "cat": "succulents", "title": "Blush-Edge Hybrid Collector Succulent", "cn_name": "桃杂 韵染粗边 桃将杂交 35", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Nursery-Grown", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10933_1.webp", "img/p_10933_2.webp"]}, {"id": 10932, "sku": "FF-10932", "cat": "succulents", "title": "Rare Spotted Adromischus Specimen (Mother Plant)", "cn_name": "泡泡 日系大黑点 大型种 TS603母本 一物一拍 密点泡泡", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["WYSIWYG Exact Plant", "Collector Size", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10932_1.webp", "img/p_10932_2.webp"]}, {"id": 10931, "sku": "FF-10931", "cat": "succulents", "title": "Rare Spotted Adromischus Specimen", "cn_name": "阿多幅 杂交睫毛猴 大型种 一物一拍 捧花大群", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["WYSIWYG Exact Plant", "Dense Cilia", "Multi-Head", "Collector Size"], "updated": "2026-12-14", "images": ["img/p_10931_1.webp", "img/p_10931_2.webp"]}, {"id": 10929, "sku": "FF-10929", "cat": "succulents", "title": "Double-Head Rare Chubby-Leaf Collector Succulent", "cn_name": "大型嘟嘟嘴 ，一物一拍双头母本，嘟嘟唇", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["WYSIWYG Exact Plant", "Multi-Head", "Collector Size"], "updated": "2026-12-14", "images": ["img/p_10929_1.webp", "img/p_10929_2.webp"]}, {"id": 10928, "sku": "FF-10928", "cat": "succulents", "title": "Collector Hoya Rare Foliage Specimen", "cn_name": "反瓣球兰，一个没长大小的叶子，养定", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Nursery-Grown", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10928_1.webp"]}, {"id": 10926, "sku": "FF-10926", "cat": "succulents", "title": "Blush-Edge Hybrid Collector Succulent", "cn_name": "核桃专拍", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Nursery-Grown", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10926_1.webp"]}, {"id": 10921, "sku": "FF-10921", "cat": "succulents", "title": "Greenhouse Collector Succulent Specimen (Mother Plant)", "cn_name": "安贞 杂714墨小锥 一物一拍20头大群母本，68货", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["WYSIWYG Exact Plant", "Collector Size", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10921_1.webp", "img/p_10921_2.webp"]}, {"id": 10911, "sku": "FF-10911", "cat": "succulents", "title": "Collector Hoya Rare Foliage Specimen", "cn_name": "泰国货球兰，一叶底座，，不退换", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["Nursery-Grown", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10911_1.webp"]}, {"id": 10908, "sku": "FF-10908", "cat": "succulents", "title": "Greenhouse Collector Succulent Specimen", "cn_name": "黑珊瑚杨奎产地带韩盆出，也可以单出，冬型种，颜值好看，植物健", "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root shipping with official Phytosanitary Certificate", "traits": ["WYSIWYG Exact Plant", "CITES-Free"], "updated": "2026-12-14", "images": ["img/p_10908_1.webp", "img/p_10908_2.webp", "img/p_10908_3.webp"]}]};
+    let activeCat = 'all';
+    let searchTerm = '';
+    let lang = 'en';
+    let bag = JSON.parse(localStorage.getItem('fanfan_bag_v1') || '[]');
+
+    const I18N = {
+      en: {
+        brandSub: '20-Acre Direct Greenhouse · China',
+        bagLabel: 'Order Bag',
+        eyebrow: 'DIRECT FROM OUR 20-ACRE (120-MU) NURSERY · 14 YEARS EXPERIENCE',
+        heroTitle: 'Rare Haworthia, Caudex & Collector Succulents — Direct From Our Greenhouse',
+        heroDesc: 'Zero middlemen. Every specimen is 100% nursery-grown, CITES-free, and shipped bare-root with an official Phytosanitary Certificate. Before you pay a cent, we film a real-time greenhouse video with your name card beside your exact plants.',
+        catHeading: 'Available Greenhouse Specimens',
+        howTitle: 'How Ordering Works (Zero Risk)',
+        wsTitle: 'Plant Shop, Live Seller or Wholesale Buyer?',
+        wsDesc: 'We supply overseas plant shops & TikTok live sellers across the USA, Southeast Asia & South Korea directly from our 20-acre (120-mu) nursery — zero middlemen, mixed wholesale boxes available, plus zero-quarantine handmade ceramic planters.',
+        add: '+ Add to Bag',
+        added: '✓ In Order Bag',
+        quote: 'Direct Farm-Gate Price · Request Quote'
+      },
+      zh: {
+        brandSub: '120亩源头直营大棚 · 14年种植经验',
+        bagLabel: '选货清单',
+        eyebrow: '中国 120 亩（20-Acre）直营多肉大棚 · 14 年经验 · 一手货源',
+        heroTitle: '稀有十二卷玉露、块根龟甲龙与精品多肉 — 大棚直发海外',
+        heroDesc: '无中间商差价，100% 人工培育非 CITES 合规品种，配官方植物检疫证与稳定快速物流（美区 ≤12 株免 USDA 进口证）。付款前免费拍带您名字卡片的大棚实时实拍视频确认状态，零风险放心购。',
+        catHeading: '大棚实时在售现货展厅',
+        howTitle: '零风险下单流程（4 步搞定）',
+        wsTitle: '海外花店 / 直播卖家 / 批发采购？',
+        wsDesc: '支持美国、东南亚（新马泰菲）及韩国花店与 TikTok 直播间小批量混批，大棚源头直供一手价，同时供应免检疫手工多肉陶瓷盆。',
+        add: '+ 加入选货单',
+        added: '✓ 已加入清单',
+        quote: '大棚一手直供价 · 点选询价'
+      },
+      ko: {
+        brandSub: '중국 14년 직영 대형 다육 농장 (120묘)',
+        bagLabel: '주문 바구니',
+        eyebrow: '중국 120묘(20에이커) 직영 다육 농장 · 14년 재배 경력 · 산지 직송',
+        heroTitle: '희귀 하월시아 · 코덱스(거북등) · 다육식물 산지 직송 카탈로그',
+        heroDesc: '중간 유통 없이 중국 대형 농장에서 직접 공급합니다. 100% 농장 재배(CITES 비대상), 공식 식물검역증명서 발급, 결제 전 고객님 성함 카드를 곁들인 실시간 농장 영상 확인 후 안전하게 거래하세요.',
+        catHeading: '현재 구매 가능한 다육이 리스트',
+        howTitle: '안심 주문 절차 (4단계)',
+        wsTitle: '한국 다육 라이브 셀러 / 도매 바이어이신가요?',
+        wsDesc: '한국·미국·동남아 라이브 방송 셀러 및 매장 대상 소량 혼합 도매 가능! 합리적인 농장 직영 도매가와 빠른 안정 배송을 지원합니다.',
+        add: '+ 바구니 담기',
+        added: '✓ 담김',
+        quote: '농장 직영가 · 견적 문의'
+      }
+    };
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.style.display = 'block';
+      clearTimeout(window._tt);
+      window._tt = setTimeout(() => el.style.display = 'none', 2800);
+    }
+
+    function saveBag() {
+      localStorage.setItem('fanfan_bag_v1', JSON.stringify(bag));
+      document.getElementById('bag-count').textContent = bag.length;
+    }
+
+    function toggleBag(id) {
+      const idx = bag.indexOf(id);
+      if (idx >= 0) {
+        bag.splice(idx, 1);
+        showToast('Removed from Order Bag');
+      } else {
+        bag.push(id);
+        showToast('Added to Order Bag ✓');
+      }
+      saveBag();
+      renderGrid();
+      renderBag();
+    }
+
+    function singleWaUrl(item) {
+      const txt = `Hi Fanfan! I'm interested in ${item.sku} (${item.title}). Could you share the farm-gate price, shipping to my country, and a quick live greenhouse video?`;
+      return `${DATA.whatsapp_base}?text=${encodeURIComponent(txt)}`;
+    }
+
+    function buildOrderMessage() {
+      const name = (document.getElementById('buyer-name').value || '').trim();
+      const country = document.getElementById('buyer-country').value;
+      const btype = document.getElementById('buyer-type').value;
+      const note = (document.getElementById('buyer-note').value || '').trim();
+      const chosen = bag.map(id => DATA.items.find(x => x.id === id)).filter(Boolean);
+      const lines = [
+        `Hi Fanfan Rare Plants!`,
+        name ? `Name: ${name}` : null,
+        `Destination: ${country}`,
+        `Type: ${btype}`,
+        '',
+        chosen.length ? 'Selected Plants:' : 'I would like to see your latest available rare succulents & pricing.',
+        ...chosen.map((it, i) => `${i+1}. ${it.sku} — ${it.title}`),
+        note ? `\nNote: ${note}` : null,
+        '\nPlease confirm availability, total with shipping, and send a quick name-card greenhouse video before payment. Thank you!'
+      ].filter(v => v !== null);
+      return lines.join('\n');
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('product-grid');
+      const t = I18N[lang];
+      const q = searchTerm.trim().toLowerCase();
+      const filtered = DATA.items.filter(it => {
+        if (activeCat !== 'all' && it.cat !== activeCat) return false;
+        if (!q) return true;
+        return (`${it.sku} ${it.title} ${it.cn_name} ${it.traits.join(' ')}`).toLowerCase().includes(q);
+      });
+      if (!filtered.length) {
+        grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:40px;color:var(--muted)">No matching specimens found. Try clearing your search filter.</div>';
+        return;
+      }
+      grid.innerHTML = filtered.map(it => {
+        const inBag = bag.includes(it.id);
+        return `
+          <article class="card">
+            <div class="card-media" onclick="openModal(${it.id})">
+              <img src="${it.images[0]}" alt="${it.title}" loading="lazy">
+              <span class="sku-badge">${it.sku}</span>
+              ${it.images.length > 1 ? `<span class="photo-badge">📷 ${it.images.length}</span>` : ''}
+            </div>
+            <div class="card-body">
+              <h3 class="card-title" onclick="openModal(${it.id})">${it.title}</h3>
+              <div class="card-cn">${it.cn_name}</div>
+              <div class="traits">${it.traits.map(tr => `<span class="trait">${tr}</span>`).join('')}</div>
+              <div class="price-note">${t.quote}</div>
+              <div class="card-actions">
+                <button class="btn-add ${inBag ? 'in-bag' : ''}" onclick="toggleBag(${it.id})">${inBag ? t.added : t.add}</button>
+                <a class="btn-wa-sm" href="${singleWaUrl(it)}" target="_blank" rel="noopener" title="Order on WhatsApp">WhatsApp</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openModal(id) {
+      const it = DATA.items.find(x => x.id === id);
+      if (!it) return;
+      document.getElementById('modal-sku').textContent = `${it.sku} · Updated ${it.updated || 'Today'}`;
+      document.getElementById('modal-title').textContent = it.title;
+      document.getElementById('modal-cn').textContent = lang === 'zh' ? it.cn_name : '';
+      document.getElementById('modal-sub').textContent = it.subtitle;
+      document.getElementById('modal-traits').innerHTML = it.traits.map(tr => `<span class="trait">${tr}</span>`).join('');
+      const mainImg = document.getElementById('modal-main-img');
+      mainImg.src = it.images[0];
+      const thumbs = document.getElementById('modal-thumbs');
+      thumbs.innerHTML = it.images.map((src, i) => `<img src="${src}" class="${i===0?'active':''}" onclick="selectModalImg('${src}', this)">`).join('');
+      const addBtn = document.getElementById('modal-add-btn');
+      const syncBtn = () => {
+        const inBag = bag.includes(id);
+        addBtn.textContent = inBag ? '✓ Added to Order Bag (Click to Remove)' : '+ Add to Order Bag';
+      };
+      syncBtn();
+      addBtn.onclick = () => { toggleBag(id); syncBtn(); };
+      document.getElementById('modal-wa-btn').href = singleWaUrl(it);
+      document.getElementById('detail-modal').classList.add('open');
+    }
+
+    function selectModalImg(src, el) {
+      document.getElementById('modal-main-img').src = src;
+      document.querySelectorAll('#modal-thumbs img').forEach(i => i.classList.remove('active'));
+      el.classList.add('active');
+    }
+
+    function renderBag() {
+      const box = document.getElementById('bag-items');
+      const chosen = bag.map(id => DATA.items.find(x => x.id === id)).filter(Boolean);
+      if (!chosen.length) {
+        box.innerHTML = '<div style="padding:18px;background:var(--cream);border-radius:12px;font-size:13px;color:var(--muted)">Your Order Bag is currently empty — add any specimens from the catalog, or submit your country below to request a custom video tour of today\'s freshest stock!</div>';
+        return;
+      }
+      box.innerHTML = chosen.map(it => `
+        <div class="bag-item">
+          <img src="${it.images[0]}" alt="${it.title}">
+          <div class="bag-item-meta">
+            <strong>${it.sku} · ${it.title}</strong>
+            <small>${it.traits.slice(0,2).join(' · ')}</small>
+          </div>
+          <button class="rm-btn" onclick="toggleBag(${it.id})">Remove</button>
+        </div>
+      `).join('');
+    }
+
+    function applyLang(l) {
+      lang = l;
+      document.body.classList.toggle('show-cn', l === 'zh');
+      const t = I18N[l];
+      document.getElementById('brand-sub').textContent = t.brandSub;
+      document.getElementById('bag-label').textContent = t.bagLabel;
+      document.getElementById('hero-eyebrow').textContent = t.eyebrow;
+      document.getElementById('hero-title').textContent = t.heroTitle;
+      document.getElementById('hero-desc').textContent = t.heroDesc;
+      document.getElementById('cat-heading').textContent = t.catHeading;
+      document.getElementById('how-title').textContent = t.howTitle;
+      document.getElementById('ws-title').textContent = t.wsTitle;
+      document.getElementById('ws-desc').textContent = t.wsDesc;
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
+      renderGrid();
+    }
+
+    // Init counts & handlers
+    document.getElementById('cnt-all').textContent = DATA.counts.all;
+    document.getElementById('cnt-haworthia').textContent = DATA.counts.haworthia;
+    document.getElementById('cnt-caudex').textContent = DATA.counts.caudex;
+    document.getElementById('cnt-succulents').textContent = DATA.counts.succulents;
+    if (DATA.counts.planters > 0) {
+      document.getElementById('tab-planters').style.display = 'inline-block';
+      document.getElementById('cnt-planters').textContent = DATA.counts.planters;
+    }
+
+    document.querySelectorAll('#cat-tabs .tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.dataset.cat;
+        document.querySelectorAll('#cat-tabs .tab').forEach(b => b.classList.toggle('active', b === btn));
+        renderGrid();
+      });
+    });
+    document.getElementById('search-input').addEventListener('input', e => {
+      searchTerm = e.target.value;
+      renderGrid();
+    });
+    document.querySelectorAll('.lang-btn').forEach(btn => btn.addEventListener('click', () => applyLang(btn.dataset.lang)));
+    document.getElementById('close-modal').addEventListener('click', () => document.getElementById('detail-modal').classList.remove('open'));
+    document.getElementById('detail-modal').addEventListener('click', e => { if (e.target.id === 'detail-modal') e.target.classList.remove('open'); });
+    document.getElementById('open-bag-btn').addEventListener('click', () => { renderBag(); document.getElementById('bag-drawer').classList.add('open'); });
+    document.getElementById('close-drawer').addEventListener('click', () => document.getElementById('bag-drawer').classList.remove('open'));
+    document.getElementById('bag-drawer').addEventListener('click', e => { if (e.target.id === 'bag-drawer') e.target.classList.remove('open'); });
+
+    document.getElementById('checkout-wa').addEventListener('click', () => {
+      const url = `${DATA.whatsapp_base}?text=${encodeURIComponent(buildOrderMessage())}`;
+      window.open(url, '_blank', 'noopener');
+    });
+    document.getElementById('checkout-tt').addEventListener('click', async () => {
+      const txt = buildOrderMessage();
+      try { await navigator.clipboard.writeText(txt); } catch (_) {}
+      showToast('Order copied! Paste into TikTok DM @hua.liu91 ✓');
+      setTimeout(() => window.open(DATA.tiktok_url, '_blank', 'noopener'), 450);
+    });
+    document.getElementById('checkout-copy').addEventListener('click', async () => {
+      const txt = buildOrderMessage();
+      try {
+        await navigator.clipboard.writeText(txt);
+        showToast('Order ticket copied to clipboard ✓');
+      } catch (_) {
+        prompt('Copy your order ticket:', txt);
+      }
+    });
+
+    saveBag();
+    renderGrid();
+  </script>
+</body>
+</html>
