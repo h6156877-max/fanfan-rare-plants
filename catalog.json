@@ -1,7 +1,7 @@
 {
   "brand": "Fanfan Rare Plants",
   "version": "2.0",
-  "generated_at": "2026-12-15 12:18",
+  "generated_at": "2026-12-15 12:42",
   "whatsapp_base": "https://wa.me/8617276619576",
   "whatsapp_display": "+86 172 7661 9576",
   "tiktok_handle": "@hua.liu91",
@@ -115,63 +115,81 @@
   "shipping_zones": {
     "USA": {
       "name": "United States",
-      "base_shipping_usd": 38,
-      "per_extra_plant_usd": 3,
-      "phyto_fee_usd": 30,
-      "free_phyto_threshold_usd": 160,
+      "base_shipping_usd": 19,
+      "per_extra_plant_usd": 0,
+      "per_extra_pot_usd": 4,
+      "free_shipping_threshold_usd": 150,
+      "phyto_fee_usd": 15,
+      "phyto_optional": true,
+      "free_phyto_threshold_usd": 150,
       "max_no_permit_plants": 12,
-      "eta_text": "Fast, reliable international transit (3–7 business days Phyto prep + carrier delivery)",
-      "customs_note": "≤12 bare-root plants need no USDA import permit. Destination customs duties/tariffs (DAP) are buyer's responsibility unless DDP quote is confirmed."
+      "eta_text": "Fast, reliable transit-hub shipping (1–12 bare-root plants flat rate)",
+      "customs_note": "1–12 bare-root plants ship at $19 flat rate (0 extra shipping per added plant; >12 plants or heavy pots quoted by weight). Standard transit clearance is $0; optional Official Phytosanitary Cert (+$15, FREE over $150) available above."
     },
     "SG": {
       "name": "Singapore",
-      "base_shipping_usd": 20,
-      "per_extra_plant_usd": 2,
-      "phyto_fee_usd": 25,
-      "free_phyto_threshold_usd": 120,
+      "base_shipping_usd": 10,
+      "per_extra_plant_usd": 0,
+      "per_extra_pot_usd": 3,
+      "free_shipping_threshold_usd": 99,
+      "phyto_fee_usd": 0,
+      "phyto_optional": false,
+      "free_phyto_threshold_usd": 0,
       "max_no_permit_plants": 0,
-      "eta_text": "Fast, reliable transit to Singapore with tracking",
-      "customs_note": "Official Phytosanitary Certificate included. Destination GST/customs (if any) per DAP terms."
+      "eta_text": "Fast, reliable transit-hub delivery to Singapore (3–6 business days)",
+      "customs_note": "Transit-hub clearance included ($0 extra certificate fee). 1–12 bare-root plants ship at $10 flat rate; FREE shipping over $99 USD."
     },
     "MY": {
       "name": "Malaysia",
-      "base_shipping_usd": 20,
-      "per_extra_plant_usd": 2,
-      "phyto_fee_usd": 25,
-      "free_phyto_threshold_usd": 120,
+      "base_shipping_usd": 10,
+      "per_extra_plant_usd": 0,
+      "per_extra_pot_usd": 3,
+      "free_shipping_threshold_usd": 99,
+      "phyto_fee_usd": 0,
+      "phyto_optional": false,
+      "free_phyto_threshold_usd": 0,
       "max_no_permit_plants": 0,
-      "eta_text": "Fast, reliable transit to Malaysia with tracking",
-      "customs_note": "Official Phytosanitary Certificate included. Buyer responsible for local import permit if required."
+      "eta_text": "Fast, reliable transit-hub delivery to Malaysia (3–8 business days)",
+      "customs_note": "Transit-hub clearance included ($0 extra certificate fee). 1–12 bare-root plants ship at $10 flat rate; FREE shipping over $99 USD."
     },
     "TH": {
       "name": "Thailand",
-      "base_shipping_usd": 22,
-      "per_extra_plant_usd": 2,
-      "phyto_fee_usd": 25,
-      "free_phyto_threshold_usd": 120,
+      "base_shipping_usd": 10,
+      "per_extra_plant_usd": 0,
+      "per_extra_pot_usd": 3,
+      "free_shipping_threshold_usd": 99,
+      "phyto_fee_usd": 0,
+      "phyto_optional": false,
+      "free_phyto_threshold_usd": 0,
       "max_no_permit_plants": 0,
-      "eta_text": "Fast, reliable transit to Thailand with tracking",
-      "customs_note": "Official Phytosanitary Certificate included. Buyer responsible for local customs/import permit if required."
+      "eta_text": "Fast, reliable transit-hub delivery to Thailand (3–7 business days)",
+      "customs_note": "Transit-hub clearance included ($0 extra certificate fee). 1–12 bare-root plants ship at $10 flat rate; FREE shipping over $99 USD."
     },
     "PH": {
       "name": "Philippines",
-      "base_shipping_usd": 24,
-      "per_extra_plant_usd": 2,
-      "phyto_fee_usd": 25,
-      "free_phyto_threshold_usd": 130,
+      "base_shipping_usd": 12,
+      "per_extra_plant_usd": 0,
+      "per_extra_pot_usd": 3,
+      "free_shipping_threshold_usd": 99,
+      "phyto_fee_usd": 0,
+      "phyto_optional": false,
+      "free_phyto_threshold_usd": 0,
       "max_no_permit_plants": 0,
-      "eta_text": "Fast, reliable transit to Philippines with tracking",
-      "customs_note": "Official Phytosanitary Certificate included. Buyer responsible for local BPI permit/customs if required."
+      "eta_text": "Fast, reliable transit-hub delivery to Philippines",
+      "customs_note": "Transit-hub clearance included ($0 extra certificate fee). 1–12 bare-root plants ship at $12 flat rate; FREE shipping over $99 USD."
     },
     "KR": {
       "name": "South Korea (한국)",
-      "base_shipping_usd": 22,
-      "per_extra_plant_usd": 2,
-      "phyto_fee_usd": 25,
-      "free_phyto_threshold_usd": 130,
+      "base_shipping_usd": 12,
+      "per_extra_plant_usd": 0,
+      "per_extra_pot_usd": 3,
+      "free_shipping_threshold_usd": 99,
+      "phyto_fee_usd": 0,
+      "phyto_optional": false,
+      "free_phyto_threshold_usd": 0,
       "max_no_permit_plants": 0,
-      "eta_text": "Fast, reliable transit to South Korea (한국 빠른 안정 배송)",
-      "customs_note": "공식 식물검역증명서 포함. 한국 통관/관세(DAP) 및 대량 도매 물류는 별도 협의 가능합니다."
+      "eta_text": "Fast, reliable transit-hub delivery to South Korea (한국 빠른 안정 배송)",
+      "customs_note": "전용 중계 창고 통관 포함(별도 검역비 $0). 1–12주 합배송 고정 $12 / $99 이상 무료배송 (대량 도매 물류 별도 협의)."
     }
   },
   "heat_pack_usd": 4,
@@ -3048,36 +3066,6 @@
       ]
     },
     {
-      "id": "10912",
-      "sku": "FF-10912",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Seed-Grown Haworthia Cooperi",
-      "cn_name": "极上斑蓝光玉露锦，尺寸4厘米左右，实物如图，精品秒杀，所见即",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 4 cm",
-      "size_cm": "4 cm",
-      "traits": [
-        "WYSIWYG",
-        "Variegated",
-        "4 cm"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 20,
-      "updated": "2026-12-15",
-      "images": [
-        "img/p_10912_1_61c12d.webp",
-        "img/p_10912_2_b5d79b.webp",
-        "img/p_10912_3_efdde2.webp"
-      ]
-    },
-    {
       "id": "10908",
       "sku": "FF-10908",
       "cat": "succulents",
@@ -5389,6 +5377,36 @@
         "img/p_10765_1_46aed8.webp",
         "img/p_10765_2_07b964.webp",
         "img/p_10765_3_0e57f9.webp"
+      ]
+    },
+    {
+      "id": "10764",
+      "sku": "FF-10764",
+      "cat": "haworthia",
+      "subcat": "cooperi",
+      "subcat_en": "Cooperi (Crystal)",
+      "title": "Seed-Grown Haworthia Cooperi",
+      "cn_name": "十二卷实生毛玉露 毛实生玉露 绒毛浓密  株型紧凑",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Dense Cilia"
+      ],
+      "wysiwyg": true,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 18,
+      "updated": "2026-12-15",
+      "images": [
+        "img/p_10764_1_992122.webp",
+        "img/p_10764_2_11b59a.webp",
+        "img/p_10764_3_5b9bac.webp"
       ]
     },
     {
