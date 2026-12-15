@@ -1,7 +1,7 @@
 {
   "brand": "Fanfan Rare Plants",
   "version": "2.0",
-  "generated_at": "2026-12-15 16:32",
+  "generated_at": "2026-12-15 21:00",
   "whatsapp_base": "https://wa.me/8617276619576",
   "whatsapp_display": "+86 172 7661 9576",
   "tiktok_handle": "@hua.liu91",
@@ -199,7 +199,7 @@
   "counts": {
     "all": 200,
     "listed": 200,
-    "wysiwyg": 161,
+    "wysiwyg": 160,
     "haworthia": 71,
     "lithops": 45,
     "caudex": 30,
@@ -2544,6 +2544,34 @@
       ]
     },
     {
+      "id": "10961",
+      "sku": "FF-10961",
+      "cat": "caudex",
+      "subcat": "rare_caudex",
+      "subcat_en": "Rare Caudex",
+      "title": "Nursery-Grown Rare Caudex Specimen",
+      "cn_name": "巨流桑 自选 块根 多肉",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "CITES-Free"
+      ],
+      "wysiwyg": false,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 22,
+      "updated": "2026-12-15",
+      "images": [
+        "img/p_10961_1_86652a.webp",
+        "img/p_10961_2_41e829.webp",
+        "img/p_10961_3_7c48f9.webp"
+      ]
+    },
+    {
       "id": "10959",
       "sku": "FF-10959",
       "cat": "haworthia",
@@ -4588,7 +4616,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "images": [
         "img/p_10813_1_2f68de.webp",
         "img/p_10813_2_704f5f.webp",
@@ -5490,7 +5518,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 62,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "images": [
         "img/p_10726_1_ccadc7.webp",
         "img/p_10726_2_4642ff.webp",
@@ -5837,7 +5865,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 43,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "images": [
         "img/p_10661_1_789715.webp",
         "img/p_10661_2_e272a1.webp",
@@ -5895,7 +5923,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 43,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "images": [
         "img/p_10616_1_4adbf3.webp",
         "img/p_10616_2_6220a1.webp",
@@ -5924,7 +5952,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 22,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "images": [
         "img/p_10615_1_bac31c.webp",
         "img/p_10615_2_16bae1.webp",
@@ -6011,7 +6039,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 49,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "images": [
         "img/p_10516_1_a844e1.webp",
         "img/p_10516_2_722d0f.webp",
@@ -6040,7 +6068,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "images": [
         "img/p_10515_1_0b08dc.webp",
         "img/p_10515_2_cc58bb.webp"
@@ -6073,35 +6101,6 @@
         "img/p_10484_1_81a7c3.webp",
         "img/p_10484_2_fdff18.webp",
         "img/p_10484_3_89caca.webp"
-      ]
-    },
-    {
-      "id": "10461",
-      "sku": "FF-10461",
-      "cat": "caudex",
-      "subcat": "rare_caudex",
-      "subcat_en": "Rare Caudex",
-      "title": "Nursery-Grown Rare Caudex Specimen",
-      "cn_name": "黎乳香 C-2976 块根 实生",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 12,
-      "updated": "2026-12-15",
-      "images": [
-        "img/p_10461_1_641b19.webp",
-        "img/p_10461_2_b25b76.webp",
-        "img/p_10461_3_90c471.webp"
       ]
     }
   ]
