@@ -1,7 +1,7 @@
 {
   "brand": "Fanfan Rare Plants",
   "version": "2.0",
-  "generated_at": "2026-12-18 21:01",
+  "generated_at": "2026-12-19 17:22",
   "whatsapp_base": "https://wa.me/8617276619576",
   "whatsapp_display": "+86 172 7661 9576",
   "tiktok_handle": "@hua.liu91",
@@ -200,11 +200,11 @@
     "all": 200,
     "listed": 200,
     "wysiwyg": 161,
-    "haworthia": 71,
+    "haworthia": 70,
     "lithops": 45,
     "caudex": 30,
     "succulents": 20,
-    "planters": 10,
+    "planters": 11,
     "bundles": 24
   },
   "items": [
@@ -232,7 +232,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 49,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/c_POT-8583_1_1130c7.webp",
         "img/c_POT-8583_2_0c5198.webp",
@@ -263,7 +263,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/c_POT-2506_1_c3fc09.webp",
         "img/c_POT-2506_2_2cdfd8.webp",
@@ -294,7 +294,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/c_POT-2397_1_306196.webp",
         "img/c_POT-2397_2_973bb9.webp",
@@ -325,10 +325,41 @@
       "status": "listed",
       "price_mode": "inquiry",
       "price_usd": 0,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/c_C-WHOLESALE-20_1_28dd59.webp",
         "img/c_C-WHOLESALE-20_2_6169e2.webp"
+      ]
+    },
+    {
+      "id": "11073",
+      "sku": "FF-11073",
+      "cat": "planters",
+      "subcat": "ceramic_pot",
+      "subcat_en": "Handmade Pots",
+      "title": "Artisan Handmade Ceramic Succulent Planter",
+      "cn_name": "实生康平锦，十二卷多肉，冠幅约7厘米。一物一拍，所见即所得",
+      "subtitle": "Zero plant quarantine required · Protective foam-wrapped ceramic shipping · Approx. 7 cm",
+      "size_cm": "7 cm",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "7 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": true,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 36,
+      "updated": "2026-12-19",
+      "images": [
+        "img/p_11073_1_90fe34.webp",
+        "img/p_11073_2_efd0ff.webp",
+        "img/p_11073_3_2acd74.webp"
       ]
     },
     {
@@ -355,7 +386,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 15,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/c_POT-2512_1_926404.webp",
         "img/c_POT-2512_2_b0cdeb.webp",
@@ -386,7 +417,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/c_POT-2509_1_79742c.webp",
         "img/c_POT-2509_2_e9a3b8.webp",
@@ -417,7 +448,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 19,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/c_POT-2510_1_d2bfd8.webp",
         "img/c_POT-2510_2_02e242.webp",
@@ -448,7 +479,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 19,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/c_POT-2514_1_881b05.webp",
         "img/c_POT-2514_2_a58daa.webp",
@@ -479,7 +510,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 19,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/c_POT-2513_1_9455e4.webp",
         "img/c_POT-2513_2_39c090.webp",
@@ -510,7 +541,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 18,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/c_POT-2508_1_efbf82.webp",
         "img/c_POT-2508_2_1ba65d.webp",
@@ -541,7 +572,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 18,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/c_POT-2396_1_95655c.webp",
         "img/c_POT-2396_2_5515c0.webp",
@@ -1759,7 +1790,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_9406_1_870d7b.webp",
         "img/p_9406_2_598572.webp",
@@ -1788,7 +1819,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_9077_1_7d67fd.webp",
         "img/p_9077_2_b09312.webp",
@@ -1817,7 +1848,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 10,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_9075_1_771277.webp",
         "img/p_9075_2_f4c510.webp",
@@ -1846,7 +1877,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 10,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_9067_1_cd0577.webp",
         "img/p_9067_2_ad021b.webp",
@@ -1876,7 +1907,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10953_1_5ffbdd.webp",
         "img/p_10953_2_95e1f2.webp",
@@ -1906,7 +1937,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10942_1_eca939.webp",
         "img/p_10942_2_4e4236.webp",
@@ -1936,7 +1967,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 19,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10674_1_b74278.webp",
         "img/p_10674_2_126118.webp",
@@ -1966,7 +1997,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10672_1_6fbb5d.webp",
         "img/p_10672_2_5a27be.webp",
@@ -1996,7 +2027,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10671_1_20f7d1.webp",
         "img/p_10671_2_bb0d61.webp",
@@ -2026,7 +2057,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10519_1_a6e6a4.webp",
         "img/p_10519_2_948725.webp",
@@ -2056,7 +2087,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10474_1_2e2c66.webp",
         "img/p_10474_2_5b2062.webp"
@@ -2175,7 +2206,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10105_1_a4ea90.webp",
         "img/p_10105_2_aedab2.webp"
@@ -2204,7 +2235,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10104_1_e5f1b6.webp",
         "img/p_10104_2_c3bb18.webp"
@@ -2233,7 +2264,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 15,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10103_1_d78add.webp",
         "img/p_10103_2_63efab.webp"
@@ -2294,7 +2325,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_9114_1_df227b.webp",
         "img/p_9114_2_37bbfc.webp",
@@ -2325,7 +2356,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_9113_1_2442f3.webp",
         "img/p_9113_2_8402e0.webp",
@@ -2355,7 +2386,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_9105_1_ef3b47.webp",
         "img/p_9105_2_2c9de0.webp",
@@ -2385,7 +2416,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 19,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_9078_1_5de093.webp",
         "img/p_9078_2_fb7306.webp",
@@ -2415,7 +2446,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 21,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_9072_1_fc5105.webp",
         "img/p_9072_2_886b1e.webp",
@@ -2446,7 +2477,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_9066_1_2b9cfa.webp",
         "img/p_9066_2_1d6f2e.webp",
@@ -2476,7 +2507,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_9065_1_3618bf.webp",
         "img/p_9065_2_975c72.webp",
@@ -2536,11 +2567,775 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_374_1_666650.webp",
         "img/p_374_2_473a93.webp",
         "img/p_374_3_676376.webp"
+      ]
+    },
+    {
+      "id": "11075",
+      "sku": "FF-11075",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Seed-Grown Haworthia Retusa / Picta Hybrid",
+      "cn_name": "红纹寿锦十二卷，实生苗，货。冠幅7.3厘米左右，叶片肥",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 7.3 cm",
+      "size_cm": "7.3 cm",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "7.3 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 72,
+      "updated": "2026-12-19",
+      "images": [
+        "img/p_11075_1_973ebf.webp",
+        "img/p_11075_2_69b356.webp",
+        "img/p_11075_3_ba5489.webp"
+      ]
+    },
+    {
+      "id": "11074",
+      "sku": "FF-11074",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Seed-Grown Haworthia Retusa / Picta Hybrid",
+      "cn_name": "红纹寿锦十二卷，实生苗，冠幅约7厘米。货，原盆原土晾干",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 7 cm",
+      "size_cm": "7 cm",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "7 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 72,
+      "updated": "2026-12-19",
+      "images": [
+        "img/p_11074_1_968860.webp",
+        "img/p_11074_2_343e15.webp",
+        "img/p_11074_3_450982.webp"
+      ]
+    },
+    {
+      "id": "11072",
+      "sku": "FF-11072",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Seed-Grown Haworthia Cooperi",
+      "cn_name": "实生康平锦，玉露十二卷锦化多肉，。直径7.8厘米，带",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 7.8 cm",
+      "size_cm": "7.8 cm",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "7.8 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 36,
+      "updated": "2026-12-19",
+      "images": [
+        "img/p_11072_1_bf74a3.webp",
+        "img/p_11072_2_a42998.webp",
+        "img/p_11072_3_972250.webp"
+      ]
+    },
+    {
+      "id": "11071",
+      "sku": "FF-11071",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Maughanii",
+      "cn_name": "实生万象紫晃之光锦，直径6.2厘米，一物一拍。新叶锦斑明亮",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 6.2 cm",
+      "size_cm": "6.2 cm",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "6.2 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 40,
+      "updated": "2026-12-19",
+      "images": [
+        "img/p_11071_1_9dd903.webp",
+        "img/p_11071_2_c595c0.webp",
+        "img/p_11071_3_3c957d.webp"
+      ]
+    },
+    {
+      "id": "11070",
+      "sku": "FF-11070",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Maughanii",
+      "cn_name": "万象紫晃之光锦十二卷，实生亚成株，叶展约7厘米。锦斑拉丝清晰",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 7 cm",
+      "size_cm": "7 cm",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "7 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 40,
+      "updated": "2026-12-19",
+      "images": [
+        "img/p_11070_1_1b7080.webp",
+        "img/p_11070_2_6c635b.webp",
+        "img/p_11070_3_0b9709.webp"
+      ]
+    },
+    {
+      "id": "11069",
+      "sku": "FF-11069",
+      "cat": "succulents",
+      "subcat": "collector_mix",
+      "subcat_en": "Collector Hybrids",
+      "title": "Greenhouse Collector Succulent Specimen",
+      "cn_name": "短宽叶黑王 底座苗",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "WYSIWYG",
+        "CITES-Free"
+      ],
+      "wysiwyg": true,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 62,
+      "updated": "2026-12-19",
+      "images": [
+        "img/p_11069_1_758598.webp",
+        "img/p_11069_2_063adf.webp",
+        "img/p_11069_3_0d2ae1.webp"
+      ]
+    },
+    {
+      "id": "11068",
+      "sku": "FF-11068",
+      "cat": "succulents",
+      "subcat": "collector_mix",
+      "subcat_en": "Collector Hybrids",
+      "title": "Greenhouse Collector Succulent Specimen",
+      "cn_name": "银带桥硬叶实生 大苗一颗",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG"
+      ],
+      "wysiwyg": true,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 62,
+      "updated": "2026-12-19",
+      "images": [
+        "img/p_11068_1_d9792e.webp",
+        "img/p_11068_2_3f3f1c.webp",
+        "img/p_11068_3_4b6333.webp"
+      ]
+    },
+    {
+      "id": "11067",
+      "sku": "FF-11067",
+      "cat": "succulents",
+      "subcat": "collector_mix",
+      "subcat_en": "Collector Hybrids",
+      "title": "Greenhouse Collector Succulent Specimen",
+      "cn_name": "EA1237蓝皮鱿鱼群生",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "WYSIWYG",
+        "Multi-Head"
+      ],
+      "wysiwyg": true,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 62,
+      "updated": "2026-12-19",
+      "images": [
+        "img/p_11067_1_2cab9f.webp",
+        "img/p_11067_2_5dee07.webp",
+        "img/p_11067_3_87e503.webp"
+      ]
+    },
+    {
+      "id": "11066",
+      "sku": "FF-11066",
+      "cat": "haworthia",
+      "subcat": "retusa_picta",
+      "subcat_en": "Retusa & Picta",
+      "title": "Seed-Grown Haworthia Retusa / Picta Hybrid",
+      "cn_name": "十二卷，寿实生12.191一物一拍，自播实生",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG"
+      ],
+      "wysiwyg": true,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 26,
+      "updated": "2026-12-19",
+      "images": [
+        "img/p_11066_1_609f82.webp",
+        "img/p_11066_2_b028a7.webp"
+      ]
+    },
+    {
+      "id": "11065",
+      "sku": "FF-11065",
+      "cat": "haworthia",
+      "subcat": "cooperi",
+      "subcat_en": "Cooperi (Crystal)",
+      "title": "Rare Collector Haworthia Specimen",
+      "cn_name": "十二卷，克里克特实生12.192一物一拍，云窗克里克特，自播",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG"
+      ],
+      "wysiwyg": true,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 47,
+      "updated": "2026-12-19",
+      "images": [
+        "img/p_11065_1_158903.webp",
+        "img/p_11065_2_20ebf7.webp",
+        "img/p_11065_3_6e9f8e.webp"
+      ]
+    },
+    {
+      "id": "11063",
+      "sku": "FF-11063",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Maughanii",
+      "cn_name": "184号糊斑月光寿锦图一母本参考| 一物一拍 | 玉露锦丨瓦",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 7 cm",
+      "size_cm": "7 cm",
+      "traits": [
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window",
+        "7 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 232,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11063_1_ab092e.webp",
+        "img/p_11063_2_57df13.webp",
+        "img/p_11063_3_b15736.webp"
+      ]
+    },
+    {
+      "id": "11062",
+      "sku": "FF-11062",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Truncata",
+      "cn_name": "114号糊斑具味城锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨万",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 6 cm",
+      "size_cm": "6 cm",
+      "traits": [
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window",
+        "6 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 83,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11062_1_c97d65.webp",
+        "img/p_11062_2_27360f.webp",
+        "img/p_11062_3_db9951.webp"
+      ]
+    },
+    {
+      "id": "11061",
+      "sku": "FF-11061",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Maughanii",
+      "cn_name": "277号红月亮万象巨大化| 一物一拍 | 玉露锦丨瓦苇十二卷",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 6.2 cm",
+      "size_cm": "6.2 cm",
+      "traits": [
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window",
+        "6.2 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 12,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11061_1_eba401.webp",
+        "img/p_11061_2_1de003.webp",
+        "img/p_11061_3_d2a254.webp"
+      ]
+    },
+    {
+      "id": "11060",
+      "sku": "FF-11060",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Truncata",
+      "cn_name": "3号糊斑樱水晶玉露锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨万",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 4.6 cm",
+      "size_cm": "4.6 cm",
+      "traits": [
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window",
+        "4.6 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 22,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11060_1_111554.webp",
+        "img/p_11060_2_57ab17.webp",
+        "img/p_11060_3_673a12.webp"
+      ]
+    },
+    {
+      "id": "11059",
+      "sku": "FF-11059",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Maughanii",
+      "cn_name": "451号皇帝锦硬叶十二卷锦| 一物一拍 | 玉露锦丨瓦苇十二",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 4.3 cm",
+      "size_cm": "4.3 cm",
+      "traits": [
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window",
+        "4.3 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 51,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11059_1_450ef5.webp",
+        "img/p_11059_2_37d84e.webp",
+        "img/p_11059_3_9b9c88.webp"
+      ]
+    },
+    {
+      "id": "11058",
+      "sku": "FF-11058",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Maughanii",
+      "cn_name": "615号大叶楼兰玉露锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 5.6 cm",
+      "size_cm": "5.6 cm",
+      "traits": [
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window",
+        "5.6 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 14,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11058_1_d4e50e.webp",
+        "img/p_11058_2_68ecbb.webp",
+        "img/p_11058_3_486e38.webp"
+      ]
+    },
+    {
+      "id": "11057",
+      "sku": "FF-11057",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Maughanii",
+      "cn_name": "647号魔刺玉露锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨万象",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 4.6 cm",
+      "size_cm": "4.6 cm",
+      "traits": [
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window",
+        "4.6 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 10,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11057_1_ee7502.webp",
+        "img/p_11057_2_0da147.webp",
+        "img/p_11057_3_6eb3d2.webp"
+      ]
+    },
+    {
+      "id": "11056",
+      "sku": "FF-11056",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Maughanii",
+      "cn_name": "606号丘比特克锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨万象",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 4.8 cm",
+      "size_cm": "4.8 cm",
+      "traits": [
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window",
+        "4.8 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 9,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11056_1_2aad3f.webp",
+        "img/p_11056_2_6ad150.webp",
+        "img/p_11056_3_df6913.webp"
+      ]
+    },
+    {
+      "id": "11055",
+      "sku": "FF-11055",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Maughanii",
+      "cn_name": "787号网纹克锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨万象锦",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 6.1 cm",
+      "size_cm": "6.1 cm",
+      "traits": [
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window",
+        "6.1 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 18,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11055_1_52a207.webp",
+        "img/p_11055_2_39172f.webp",
+        "img/p_11055_3_311ebe.webp"
+      ]
+    },
+    {
+      "id": "11054",
+      "sku": "FF-11054",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Maughanii",
+      "cn_name": "308号隼×玄武玉扇锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 7.3 cm",
+      "size_cm": "7.3 cm",
+      "traits": [
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window",
+        "7.3 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 26,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11054_1_a39a67.webp",
+        "img/p_11054_2_cc0087.webp",
+        "img/p_11054_3_d383a7.webp"
+      ]
+    },
+    {
+      "id": "11053",
+      "sku": "FF-11053",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Maughanii",
+      "cn_name": "328号实生糊斑玉露锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 4.4 cm",
+      "size_cm": "4.4 cm",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 21,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11053_1_f41d83.webp",
+        "img/p_11053_2_5b540a.webp",
+        "img/p_11053_3_cc18b2.webp"
+      ]
+    },
+    {
+      "id": "11052",
+      "sku": "FF-11052",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Collector Haworthia Maughanii",
+      "cn_name": "455号巨大赤线玉露锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 6.4 cm",
+      "size_cm": "6.4 cm",
+      "traits": [
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window",
+        "6.4 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 27,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11052_1_c2697c.webp",
+        "img/p_11052_2_9e118e.webp",
+        "img/p_11052_3_3cf400.webp"
+      ]
+    },
+    {
+      "id": "11051",
+      "sku": "FF-11051",
+      "cat": "haworthia",
+      "subcat": "cooperi",
+      "subcat_en": "Cooperi (Crystal)",
+      "title": "Clear-Window Ciliated Haworthia Cooperi",
+      "cn_name": "十二卷实生玉露多肉植物，薄皮优选实生针管毛母本，透窗",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Crystal Window",
+        "Dense Cilia"
+      ],
+      "wysiwyg": true,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 40,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11051_1_88b06d.webp",
+        "img/p_11051_2_7fdfd7.webp",
+        "img/p_11051_3_e62750.webp"
+      ]
+    },
+    {
+      "id": "11050",
+      "sku": "FF-11050",
+      "cat": "haworthia",
+      "subcat": "cooperi",
+      "subcat_en": "Cooperi (Crystal)",
+      "title": "Clear-Window Ciliated Haworthia Cooperi",
+      "cn_name": "十二卷实生玉露多肉植物，优选薄皮实生针管毛母本，透窗",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Crystal Window",
+        "Dense Cilia"
+      ],
+      "wysiwyg": true,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 39,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11050_1_1f6579.webp",
+        "img/p_11050_2_21920e.webp",
+        "img/p_11050_3_aa1f36.webp"
+      ]
+    },
+    {
+      "id": "11049",
+      "sku": "FF-11049",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Crystal Clear-Window Haworthia Cooperi",
+      "cn_name": "十二卷实生玉露多肉植物，薄皮透窗玉露锦，透窗，根系健",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 58,
+      "updated": "2026-12-18",
+      "images": [
+        "img/p_11049_1_063f49.webp",
+        "img/p_11049_2_f02d4e.webp",
+        "img/p_11049_3_43d11b.webp"
       ]
     },
     {
@@ -2685,7 +3480,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 30,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_11034_1_b076fe.webp",
         "img/p_11034_2_d2e814.webp",
@@ -2772,7 +3567,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 18,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_11031_1_819170.webp",
         "img/p_11031_2_4e83d1.webp",
@@ -2801,7 +3596,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 22,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_11030_1_33a758.webp",
         "img/p_11030_2_0551d3.webp",
@@ -2831,7 +3626,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 66,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_11029_1_7b9522.webp",
         "img/p_11029_2_bd34d8.webp",
@@ -2860,7 +3655,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 381,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_11026_1_57c7e0.webp",
         "img/p_11026_2_c8605f.webp",
@@ -3036,7 +3831,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_11015_1_3e4ad0.webp",
         "img/p_11015_2_80b351.webp",
@@ -3093,7 +3888,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 72,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_11006_1_a81311.webp",
         "img/p_11006_2_873130.webp",
@@ -4131,7 +4926,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 47,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10970_1_1057d2.webp",
         "img/p_10970_2_a1837d.webp",
@@ -4160,7 +4955,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 18,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10969_1_b91abc.webp",
         "img/p_10969_2_5bebeb.webp",
@@ -4189,7 +4984,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10968_1_7368f3.webp",
         "img/p_10968_2_0b01dc.webp",
@@ -4218,7 +5013,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10967_1_1144fb.webp",
         "img/p_10967_2_574c06.webp",
@@ -4247,7 +5042,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10966_1_e8800a.webp",
         "img/p_10966_2_9a61ef.webp",
@@ -4305,7 +5100,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 101,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10964_1_f072cc.webp",
         "img/p_10964_2_6116da.webp",
@@ -4334,7 +5129,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 39,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10963_1_5cb769.webp",
         "img/p_10963_2_5d712a.webp",
@@ -4420,7 +5215,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10958_1_dae835.webp",
         "img/p_10958_2_973bdd.webp",
@@ -4508,7 +5303,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 22,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10954_1_13e362.webp",
         "img/p_10954_2_71a1c4.webp",
@@ -4573,157 +5368,6 @@
       ]
     },
     {
-      "id": "10938",
-      "sku": "FF-10938",
-      "cat": "haworthia",
-      "subcat": "cooperi",
-      "subcat_en": "Cooperi (Crystal)",
-      "title": "Crystal Clear-Window Haworthia Cooperi",
-      "cn_name": "十二卷实生玉露多肉植物，实生大窗薄皮透窗",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Crystal Window"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 9,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10938_1_215fbf.webp",
-        "img/p_10938_2_56a3a7.webp",
-        "img/p_10938_3_928f38.webp"
-      ]
-    },
-    {
-      "id": "10937",
-      "sku": "FF-10937",
-      "cat": "haworthia",
-      "subcat": "cooperi",
-      "subcat_en": "Cooperi (Crystal)",
-      "title": "Clear-Window Ciliated Haworthia Cooperi",
-      "cn_name": "十二卷实生玉露多肉植物，大窗浓毛实生玉露，，浓毛",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Crystal Window",
-        "Dense Cilia"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 14,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10937_1_0c142f.webp",
-        "img/p_10937_2_5b8a3c.webp",
-        "img/p_10937_3_6946b0.webp"
-      ]
-    },
-    {
-      "id": "10936",
-      "sku": "FF-10936",
-      "cat": "haworthia",
-      "subcat": "cooperi",
-      "subcat_en": "Cooperi (Crystal)",
-      "title": "Clear-Window Ciliated Haworthia Cooperi",
-      "cn_name": "十二卷实生玉露多肉植物，薄皮实生针管毛，透窗，状态很",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Crystal Window",
-        "Dense Cilia"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 14,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10936_1_edc613.webp",
-        "img/p_10936_2_20243f.webp",
-        "img/p_10936_3_09c950.webp"
-      ]
-    },
-    {
-      "id": "10935",
-      "sku": "FF-10935",
-      "cat": "haworthia",
-      "subcat": "retusa_picta",
-      "subcat_en": "Retusa & Picta",
-      "title": "Haworthia 'Meiji' Retusa Specimen",
-      "cn_name": "美吉寿 十二卷多肉植物  浅墨品种",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "WYSIWYG",
-        "CITES-Free"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 19,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10935_1_aae895.webp",
-        "img/p_10935_2_a0ea66.webp",
-        "img/p_10935_3_5a65a1.webp"
-      ]
-    },
-    {
-      "id": "10934",
-      "sku": "FF-10934",
-      "cat": "haworthia",
-      "subcat": "maughanii",
-      "subcat_en": "Maughanii",
-      "title": "Jade-Window Haworthia Maughanii",
-      "cn_name": "莹石万象 无纹糯窗品种 小苗3cm 可以",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 3 cm",
-      "size_cm": "3 cm",
-      "traits": [
-        "WYSIWYG",
-        "Crystal Window",
-        "3 cm"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 15,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10934_1_b95630.webp",
-        "img/p_10934_2_3484fa.webp",
-        "img/p_10934_3_8a5246.webp"
-      ]
-    },
-    {
       "id": "10933",
       "sku": "FF-10933",
       "cat": "succulents",
@@ -4773,7 +5417,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 81,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10932_1_ad3cd6.webp",
         "img/p_10932_2_53aa7e.webp"
@@ -4802,39 +5446,10 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10931_1_35818d.webp",
         "img/p_10931_2_224cf0.webp"
-      ]
-    },
-    {
-      "id": "10930",
-      "sku": "FF-10930",
-      "cat": "haworthia",
-      "subcat": "retusa_picta",
-      "subcat_en": "Retusa & Picta",
-      "title": "Seed-Grown Haworthia Retusa / Picta Hybrid",
-      "cn_name": "实生寿，德鲁白白百合x美吉群蛟",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 43,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10930_1_12c79b.webp",
-        "img/p_10930_2_933d6e.webp",
-        "img/p_10930_3_9fcab8.webp"
       ]
     },
     {
@@ -4859,7 +5474,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10929_1_5fcf0c.webp",
         "img/p_10929_2_bcfd02.webp"
@@ -4887,98 +5502,10 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10921_1_f8d5b1.webp",
         "img/p_10921_2_cc057e.webp"
-      ]
-    },
-    {
-      "id": "10917",
-      "sku": "FF-10917",
-      "cat": "haworthia",
-      "subcat": "cooperi",
-      "subcat_en": "Cooperi (Crystal)",
-      "title": "Rare Collector Haworthia Specimen",
-      "cn_name": "十二卷，白银实生12.131一物一拍，深海实生",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 18,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10917_1_602755.webp",
-        "img/p_10917_2_fdf75f.webp",
-        "img/p_10917_3_8b1886.webp"
-      ]
-    },
-    {
-      "id": "10915",
-      "sku": "FF-10915",
-      "cat": "haworthia",
-      "subcat": "cooperi",
-      "subcat_en": "Cooperi (Crystal)",
-      "title": "Rare Collector Haworthia Specimen",
-      "cn_name": "十二卷，克里克特实生12.133一物一拍，自播实生",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 47,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10915_1_ec47b2.webp",
-        "img/p_10915_2_d50218.webp",
-        "img/p_10915_3_9f870b.webp"
-      ]
-    },
-    {
-      "id": "10913",
-      "sku": "FF-10913",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Seed-Grown Haworthia Cooperi",
-      "cn_name": "极上斑蓝光玉露锦，尺寸3厘米左右，实物如图，精品秒杀，所见即",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 3 cm",
-      "size_cm": "3 cm",
-      "traits": [
-        "WYSIWYG",
-        "Variegated",
-        "3 cm"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 20,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10913_1_c69f6b.webp",
-        "img/p_10913_2_40d563.webp",
-        "img/p_10913_3_be6d65.webp"
       ]
     },
     {
@@ -5003,7 +5530,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 97,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10908_1_750627.webp",
         "img/p_10908_2_c25f29.webp",
@@ -5032,133 +5559,11 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10901_1_2a99f6.webp",
         "img/p_10901_2_3c0704.webp",
         "img/p_10901_3_c1b12e.webp"
-      ]
-    },
-    {
-      "id": "10888",
-      "sku": "FF-10888",
-      "cat": "haworthia",
-      "subcat": "gasteria",
-      "subcat_en": "Gasteria",
-      "title": "Rare Gasteria Specimen",
-      "cn_name": "多肉植物盆栽 鲨鱼掌 卧牛群 一物一图 实物拍摄11.260",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "WYSIWYG",
-        "CITES-Free"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 12,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10888_1_9c7b5a.webp",
-        "img/p_10888_2_4917dd.webp",
-        "img/p_10888_3_8c5189.webp"
-      ]
-    },
-    {
-      "id": "10885",
-      "sku": "FF-10885",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Jade-Window Haworthia Maughanii",
-      "cn_name": "577号糊斑龙珠玉露锦 玉露锦 十二卷 多肉植物 一物一拍带",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 9 cm",
-      "size_cm": "9 cm",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 33,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10885_1_34db87.webp",
-        "img/p_10885_2_882956.webp",
-        "img/p_10885_3_548db2.webp"
-      ]
-    },
-    {
-      "id": "10884",
-      "sku": "FF-10884",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Jade-Window Haworthia Maughanii",
-      "cn_name": "亲指姬锦 万象 玉露锦，寿锦 瓦苇十二卷多肉植物一物一拍",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 30,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10884_1_3e79f9.webp",
-        "img/p_10884_2_65c169.webp",
-        "img/p_10884_3_b695d9.webp"
-      ]
-    },
-    {
-      "id": "10883",
-      "sku": "FF-10883",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Jade-Window Haworthia Maughanii",
-      "cn_name": "338号爱心寿锦一物一拍，根系好",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 9 cm",
-      "size_cm": "9 cm",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 34,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10883_1_1a0d31.webp",
-        "img/p_10883_2_c8a323.webp",
-        "img/p_10883_3_e61b72.webp"
       ]
     },
     {
@@ -5183,7 +5588,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10876_1_e7d2e2.webp",
         "img/p_10876_2_3155db.webp",
@@ -5212,39 +5617,11 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10875_1_84d56f.webp",
         "img/p_10875_2_1f2644.webp",
         "img/p_10875_3_1c52ee.webp"
-      ]
-    },
-    {
-      "id": "10872",
-      "sku": "FF-10872",
-      "cat": "haworthia",
-      "subcat": "cooperi",
-      "subcat_en": "Cooperi (Crystal)",
-      "title": "Rare Collector Haworthia Specimen",
-      "cn_name": "十二卷，克里克特实生12.113一物一拍，自播实生",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 26,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10872_1_236d97.webp",
-        "img/p_10872_2_131769.webp"
       ]
     },
     {
@@ -5391,284 +5768,6 @@
         "img/p_10865_1_48c24c.webp",
         "img/p_10865_2_886682.webp",
         "img/p_10865_3_a06886.webp"
-      ]
-    },
-    {
-      "id": "10862",
-      "sku": "FF-10862",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Jade-Window Haworthia Maughanii",
-      "cn_name": "火凤凰克锦 瓦苇十二卷多肉植物 一物一拍服盆货",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 7 cm",
-      "size_cm": "7 cm",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 32,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10862_1_d210bb.webp",
-        "img/p_10862_2_8045a6.webp",
-        "img/p_10862_3_9aa5dc.webp"
-      ]
-    },
-    {
-      "id": "10859",
-      "sku": "FF-10859",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Jade-Window Haworthia Maughanii",
-      "cn_name": "202号冬之星座硬叶锦 十二卷多肉植物 一物一拍根子好",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 10 cm",
-      "size_cm": "10 cm",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 26,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10859_1_01c19b.webp",
-        "img/p_10859_2_7734f8.webp",
-        "img/p_10859_3_c37d06.webp"
-      ]
-    },
-    {
-      "id": "10858",
-      "sku": "FF-10858",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Jade-Window Haworthia Maughanii",
-      "cn_name": "577号冬之星座硬叶锦 十二卷多肉植物 一物一拍根子好",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 10 cm",
-      "size_cm": "10 cm",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 26,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10858_1_c8add1.webp",
-        "img/p_10858_2_7e62db.webp",
-        "img/p_10858_3_4334b8.webp"
-      ]
-    },
-    {
-      "id": "10857",
-      "sku": "FF-10857",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Jade-Window Haworthia Maughanii",
-      "cn_name": "85号亲指姬寿锦 瓦苇十二卷多肉植物 ，一物一拍一物一拍根子",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 5.3 cm",
-      "size_cm": "5.3 cm",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 41,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10857_1_c0401f.webp",
-        "img/p_10857_2_8bf4f1.webp",
-        "img/p_10857_3_65b0bf.webp"
-      ]
-    },
-    {
-      "id": "10856",
-      "sku": "FF-10856",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Jade-Window Haworthia Maughanii",
-      "cn_name": "20号三仙变异锦 瓦苇十二卷锦 一物一拍根好",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 9 cm",
-      "size_cm": "9 cm",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 13,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10856_1_6f4f6c.webp",
-        "img/p_10856_2_a61338.webp",
-        "img/p_10856_3_f66398.webp"
-      ]
-    },
-    {
-      "id": "10855",
-      "sku": "FF-10855",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Jade-Window Haworthia Maughanii",
-      "cn_name": "69号水晶玉露锦 瓦苇十二卷多肉植物 一物一拍有根",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 9 cm",
-      "size_cm": "9 cm",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 42,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10855_1_3c7daa.webp",
-        "img/p_10855_2_88da49.webp",
-        "img/p_10855_3_e3d328.webp"
-      ]
-    },
-    {
-      "id": "10854",
-      "sku": "FF-10854",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Collector Haworthia Truncata",
-      "cn_name": "玉扇锦 瓦苇十二卷多肉植物 一物一拍 货",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 7 cm",
-      "size_cm": "7 cm",
-      "traits": [
-        "WYSIWYG",
-        "Variegated",
-        "7 cm"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 26,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10854_1_85c96d.webp",
-        "img/p_10854_2_0e6ce6.webp",
-        "img/p_10854_3_4282af.webp"
-      ]
-    },
-    {
-      "id": "10853",
-      "sku": "FF-10853",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Jade-Window Haworthia Maughanii",
-      "cn_name": "冰沙糖锦 瓦苇十二卷多肉植物 卧牛 一物一拍",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 7 cm",
-      "size_cm": "7 cm",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 14,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10853_1_023b23.webp",
-        "img/p_10853_2_3adadd.webp",
-        "img/p_10853_3_6c0e4f.webp"
-      ]
-    },
-    {
-      "id": "10852",
-      "sku": "FF-10852",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Jade-Window Haworthia Maughanii",
-      "cn_name": "裹般若锦 瓦苇十二卷多肉植物 卧牛 一物一拍",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 7 cm",
-      "size_cm": "7 cm",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 14,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10852_1_addf14.webp",
-        "img/p_10852_2_8d992e.webp",
-        "img/p_10852_3_8eb506.webp"
       ]
     },
     {
@@ -5838,7 +5937,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10816_1_205116.webp",
         "img/p_10816_2_aa98aa.webp"
@@ -5896,40 +5995,11 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 62,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "images": [
         "img/p_10726_1_ccadc7.webp",
         "img/p_10726_2_4642ff.webp",
         "img/p_10726_3_6902e2.webp"
-      ]
-    },
-    {
-      "id": "10724",
-      "sku": "FF-10724",
-      "cat": "succulents",
-      "subcat": "collector_mix",
-      "subcat_en": "Collector Hybrids",
-      "title": "Collector Hoya Rare Foliage Specimen",
-      "cn_name": "僧帽球兰，养定，，不退换",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "WYSIWYG",
-        "CITES-Free"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 43,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10724_1_9ff4da.webp",
-        "img/p_10724_2_d1cdbd.webp",
-        "img/p_10724_3_c586d4.webp"
       ]
     },
     {
@@ -6075,63 +6145,6 @@
         "img/p_10688_1_985a01.webp",
         "img/p_10688_2_6f346e.webp",
         "img/p_10688_3_c7b020.webp"
-      ]
-    },
-    {
-      "id": "10685",
-      "sku": "FF-10685",
-      "cat": "succulents",
-      "subcat": "collector_mix",
-      "subcat_en": "Collector Hybrids",
-      "title": "Collector Hoya Rare Foliage Specimen",
-      "cn_name": "倪羽球兰，鲜切5片，还可以再切上面两片180，下面3片240",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "WYSIWYG",
-        "CITES-Free"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 70,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10685_1_adf8e6.webp",
-        "img/p_10685_2_a176dc.webp"
-      ]
-    },
-    {
-      "id": "10661",
-      "sku": "FF-10661",
-      "cat": "succulents",
-      "subcat": "collector_mix",
-      "subcat_en": "Collector Hybrids",
-      "title": "Greenhouse Collector Succulent Specimen",
-      "cn_name": "GN弹簧草",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "WYSIWYG",
-        "CITES-Free"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 43,
-      "updated": "2026-12-18",
-      "images": [
-        "img/p_10661_1_789715.webp",
-        "img/p_10661_2_e272a1.webp",
-        "img/p_10661_3_50448e.webp"
       ]
     }
   ]
