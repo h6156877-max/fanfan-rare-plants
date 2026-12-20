@@ -1,7 +1,7 @@
 {
   "brand": "Fanfan Rare Plants",
   "version": "2.0",
-  "generated_at": "2026-12-20 21:03",
+  "generated_at": "2026-12-20 21:06",
   "whatsapp_base": "https://wa.me/8617276619576",
   "whatsapp_display": "+86 172 7661 9576",
   "tiktok_handle": "@hua.liu91",
@@ -2637,6 +2637,64 @@
       ]
     },
     {
+      "id": "11206",
+      "sku": "FF-11206",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Rare Gasteria Specimen",
+      "cn_name": "多肉植物盆栽 鲨鱼掌 卧牛少锦 一物一图 实物拍摄12.15",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "WYSIWYG",
+        "Variegated"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 18,
+      "updated": "2026-12-20",
+      "images": [
+        "img/p_11206_1_6bff55.webp",
+        "img/p_11206_2_cd0c39.webp",
+        "img/p_11206_3_7576cc.webp"
+      ]
+    },
+    {
+      "id": "11205",
+      "sku": "FF-11205",
+      "cat": "haworthia",
+      "subcat": "gasteria",
+      "subcat_en": "Gasteria",
+      "title": "Rare Gasteria Specimen",
+      "cn_name": "多肉植物盆栽 鲨鱼掌 卧牛实生 一物一图 实物拍摄12.15",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG"
+      ],
+      "wysiwyg": true,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 18,
+      "updated": "2026-12-20",
+      "images": [
+        "img/p_11205_1_952a28.webp",
+        "img/p_11205_2_7cfb92.webp",
+        "img/p_11205_3_1ec311.webp"
+      ]
+    },
+    {
       "id": "11204",
       "sku": "FF-11204",
       "cat": "haworthia",
@@ -4828,68 +4886,6 @@
         "img/p_11101_1_43ab10.webp",
         "img/p_11101_2_470321.webp",
         "img/p_11101_3_8eeac1.webp"
-      ]
-    },
-    {
-      "id": "11100",
-      "sku": "FF-11100",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Collector Haworthia Maughanii",
-      "cn_name": "82号磨面锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨万象锦丨玉",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 6.4 cm",
-      "size_cm": "6.4 cm",
-      "traits": [
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window",
-        "6.4 cm"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 18,
-      "updated": "2026-12-20",
-      "images": [
-        "img/p_11100_1_2c2635.webp",
-        "img/p_11100_2_d0fe10.webp",
-        "img/p_11100_3_63de66.webp"
-      ]
-    },
-    {
-      "id": "11099",
-      "sku": "FF-11099",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Collector Haworthia Maughanii",
-      "cn_name": "120号糊斑水晶玉露锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 5 cm",
-      "size_cm": "5 cm",
-      "traits": [
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window",
-        "5 cm"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 157,
-      "updated": "2026-12-20",
-      "images": [
-        "img/p_11099_1_36058a.webp",
-        "img/p_11099_2_6048db.webp",
-        "img/p_11099_3_f5bca0.webp"
       ]
     },
     {
