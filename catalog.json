@@ -1,7 +1,7 @@
 {
   "brand": "Fanfan Rare Plants",
   "version": "2.0",
-  "generated_at": "2026-12-23 21:02",
+  "generated_at": "2026-12-24 09:02",
   "whatsapp_base": "https://wa.me/8617276619576",
   "whatsapp_display": "+86 172 7661 9576",
   "tiktok_handle": "@hua.liu91",
@@ -200,13 +200,13 @@
   "counts": {
     "all": 400,
     "listed": 400,
-    "wysiwyg": 358,
+    "wysiwyg": 357,
     "haworthia": 182,
     "lithops": 47,
-    "caudex": 68,
-    "succulents": 62,
+    "caudex": 69,
+    "succulents": 60,
     "planters": 16,
-    "bundles": 25
+    "bundles": 26
   },
   "items": [
     {
@@ -233,7 +233,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 49,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/c_POT-8583_1_1130c7.webp",
         "img/c_POT-8583_2_0c5198.webp",
@@ -264,7 +264,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/c_POT-2506_1_c3fc09.webp",
         "img/c_POT-2506_2_2cdfd8.webp",
@@ -295,7 +295,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/c_POT-2397_1_306196.webp",
         "img/c_POT-2397_2_973bb9.webp",
@@ -326,7 +326,7 @@
       "status": "listed",
       "price_mode": "inquiry",
       "price_usd": 0,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/c_C-WHOLESALE-20_1_28dd59.webp",
         "img/c_C-WHOLESALE-20_2_6169e2.webp"
@@ -505,7 +505,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 12,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9738_1_162c4e.webp",
         "img/p_9738_2_31d09a.webp",
@@ -536,7 +536,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 15,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/c_POT-2512_1_926404.webp",
         "img/c_POT-2512_2_b0cdeb.webp",
@@ -567,7 +567,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/c_POT-2509_1_79742c.webp",
         "img/c_POT-2509_2_e9a3b8.webp",
@@ -598,7 +598,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 19,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/c_POT-2510_1_d2bfd8.webp",
         "img/c_POT-2510_2_02e242.webp",
@@ -629,7 +629,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 19,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/c_POT-2514_1_881b05.webp",
         "img/c_POT-2514_2_a58daa.webp",
@@ -660,7 +660,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 19,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/c_POT-2513_1_9455e4.webp",
         "img/c_POT-2513_2_39c090.webp",
@@ -691,7 +691,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 18,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/c_POT-2508_1_efbf82.webp",
         "img/c_POT-2508_2_1ba65d.webp",
@@ -722,7 +722,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 18,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/c_POT-2396_1_95655c.webp",
         "img/c_POT-2396_2_5515c0.webp",
@@ -840,7 +840,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 22,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10684_1_ea1d4b.webp",
         "img/p_10684_2_39720d.webp",
@@ -1680,7 +1680,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9748_1_6d1f8e.webp",
         "img/p_9748_2_5b1a1a.webp",
@@ -1709,7 +1709,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9747_1_c8da57.webp",
         "img/p_9747_2_569e28.webp",
@@ -1738,7 +1738,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9745_1_02e1fe.webp",
         "img/p_9745_2_7a9337.webp",
@@ -1767,7 +1767,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 7,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9744_1_ccba58.webp",
         "img/p_9744_2_48cfdb.webp",
@@ -1970,7 +1970,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9077_1_7d67fd.webp",
         "img/p_9077_2_b09312.webp",
@@ -1999,7 +1999,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 10,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9075_1_771277.webp",
         "img/p_9075_2_f4c510.webp",
@@ -2028,7 +2028,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 10,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9067_1_cd0577.webp",
         "img/p_9067_2_ad021b.webp",
@@ -2057,7 +2057,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_8917_1_ff2771.webp",
         "img/p_8917_2_9481a2.webp",
@@ -2086,11 +2086,41 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_7348_1_e11fdf.webp",
         "img/p_7348_2_91c40c.webp",
         "img/p_7348_3_d188d8.webp"
+      ]
+    },
+    {
+      "id": "11431",
+      "sku": "FF-11431",
+      "cat": "bundles",
+      "subcat": "wholesale_lot",
+      "subcat_en": "Live-Seller Wholesale Lots",
+      "title": "Greenhouse Collector Succulent Specimen (Wholesale Lot · 5 pcs)",
+      "cn_name": "冰玉石化群七头群",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "Min. 5 pcs",
+        "Wholesale Lot",
+        "CITES-Free"
+      ],
+      "wysiwyg": false,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 5,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 26,
+      "updated": "2026-12-24",
+      "images": [
+        "img/p_11431_1_c1a762.webp",
+        "img/p_11431_2_3e5f40.webp",
+        "img/p_11431_3_27be3a.webp"
       ]
     },
     {
@@ -2116,7 +2146,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 31,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11078_1_863138.webp",
         "img/p_11078_2_ffdc51.webp",
@@ -2146,7 +2176,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10953_1_5ffbdd.webp",
         "img/p_10953_2_95e1f2.webp",
@@ -2176,7 +2206,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10942_1_eca939.webp",
         "img/p_10942_2_4e4236.webp",
@@ -2206,7 +2236,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 19,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10674_1_b74278.webp",
         "img/p_10674_2_126118.webp",
@@ -2236,7 +2266,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10672_1_6fbb5d.webp",
         "img/p_10672_2_5a27be.webp",
@@ -2266,7 +2296,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10671_1_20f7d1.webp",
         "img/p_10671_2_bb0d61.webp",
@@ -2296,7 +2326,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10519_1_a6e6a4.webp",
         "img/p_10519_2_948725.webp",
@@ -2355,7 +2385,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10387_1_19b196.webp",
         "img/p_10387_2_a22205.webp"
@@ -2384,7 +2414,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 31,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10106_1_1e1904.webp",
         "img/p_10106_2_ad7d51.webp",
@@ -2414,7 +2444,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10105_1_a4ea90.webp",
         "img/p_10105_2_aedab2.webp"
@@ -2443,7 +2473,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10104_1_e5f1b6.webp",
         "img/p_10104_2_c3bb18.webp"
@@ -2472,7 +2502,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 15,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10103_1_d78add.webp",
         "img/p_10103_2_63efab.webp"
@@ -2502,7 +2532,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9291_1_0315d0.webp",
         "img/p_9291_2_7baaa9.webp",
@@ -2533,7 +2563,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9114_1_df227b.webp",
         "img/p_9114_2_37bbfc.webp",
@@ -2564,7 +2594,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9113_1_2442f3.webp",
         "img/p_9113_2_8402e0.webp",
@@ -2594,7 +2624,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9105_1_ef3b47.webp",
         "img/p_9105_2_2c9de0.webp",
@@ -2624,7 +2654,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 19,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9078_1_5de093.webp",
         "img/p_9078_2_fb7306.webp",
@@ -2654,7 +2684,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 21,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9072_1_fc5105.webp",
         "img/p_9072_2_886b1e.webp",
@@ -2685,7 +2715,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9066_1_2b9cfa.webp",
         "img/p_9066_2_1d6f2e.webp",
@@ -2715,7 +2745,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9065_1_3618bf.webp",
         "img/p_9065_2_975c72.webp",
@@ -2745,7 +2775,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 21,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9048_1_9b9cc8.webp",
         "img/p_9048_2_9c5c11.webp",
@@ -2775,7 +2805,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_374_1_666650.webp",
         "img/p_374_2_473a93.webp",
@@ -2805,11 +2835,194 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 20,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_157_1_4778f7.webp",
         "img/p_157_2_d01e39.webp",
         "img/p_157_3_ec9f77.webp"
+      ]
+    },
+    {
+      "id": "11434",
+      "sku": "FF-11434",
+      "cat": "caudex",
+      "subcat": "rare_caudex",
+      "subcat_en": "Rare Caudex",
+      "title": "Nursery-Grown Rare Caudex Specimen",
+      "cn_name": "巨流桑 自选 块根 多肉",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "CITES-Free"
+      ],
+      "wysiwyg": false,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 22,
+      "updated": "2026-12-24",
+      "images": [
+        "img/p_11434_1_6b41cc.webp",
+        "img/p_11434_2_8329f4.webp",
+        "img/p_11434_3_a93f11.webp"
+      ]
+    },
+    {
+      "id": "11428",
+      "sku": "FF-11428",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Seed-Grown Haworthia Cooperi",
+      "cn_name": "花水晶玉露锦，实生非组，锦斑通透，绿黄相间，。株径约",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 6.5 cm",
+      "size_cm": "6.5 cm",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 22,
+      "updated": "2026-12-23",
+      "images": [
+        "img/p_11428_1_f35a51.webp",
+        "img/p_11428_2_910f82.webp",
+        "img/p_11428_3_99f0a3.webp"
+      ]
+    },
+    {
+      "id": "11427",
+      "sku": "FF-11427",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Seed-Grown Haworthia Retusa / Picta Hybrid",
+      "cn_name": "实生寿锦，瓦苇十二卷多肉植物，籽播实生苗，非组培",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 9.2 cm",
+      "size_cm": "9.2 cm",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "9.2 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 28,
+      "updated": "2026-12-23",
+      "images": [
+        "img/p_11427_1_5e6da8.webp",
+        "img/p_11427_2_2d279e.webp",
+        "img/p_11427_3_eb36cf.webp"
+      ]
+    },
+    {
+      "id": "11426",
+      "sku": "FF-11426",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Seed-Grown Haworthia Retusa / Picta Hybrid",
+      "cn_name": "实生寿锦十二卷，籽播实生苗，冠幅约8厘米，货",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 8 cm",
+      "size_cm": "8 cm",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "8 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 36,
+      "updated": "2026-12-23",
+      "images": [
+        "img/p_11426_1_1c0dfa.webp",
+        "img/p_11426_2_5fdde3.webp",
+        "img/p_11426_3_393d2a.webp"
+      ]
+    },
+    {
+      "id": "11425",
+      "sku": "FF-11425",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Jade-Window Haworthia Maughanii",
+      "cn_name": "249号裹克实生锦锦 瓦苇十二卷多肉植物 不议价一物一拍根系",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 9 cm",
+      "size_cm": "9 cm",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 21,
+      "updated": "2026-12-23",
+      "images": [
+        "img/p_11425_1_8470c8.webp",
+        "img/p_11425_2_f565d7.webp",
+        "img/p_11425_3_e73b08.webp"
+      ]
+    },
+    {
+      "id": "11424",
+      "sku": "FF-11424",
+      "cat": "haworthia",
+      "subcat": "variegated",
+      "subcat_en": "Variegated",
+      "title": "Variegated Jade-Window Haworthia Maughanii",
+      "cn_name": "138号大黑天克锦 瓦苇十二卷多肉植物 一物一拍",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 7 cm",
+      "size_cm": "7 cm",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "Crystal Window"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 23,
+      "updated": "2026-12-23",
+      "images": [
+        "img/p_11424_1_41d90d.webp",
+        "img/p_11424_2_2dda60.webp",
+        "img/p_11424_3_842e91.webp"
       ]
     },
     {
@@ -2834,7 +3047,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11421_1_1b4b8b.webp",
         "img/p_11421_2_3c7054.webp"
@@ -3392,7 +3605,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11400_1_7599aa.webp",
         "img/p_11400_2_8492ec.webp",
@@ -3657,7 +3870,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11390_1_7112ba.webp",
         "img/p_11390_2_0a425d.webp",
@@ -3686,7 +3899,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11389_1_973633.webp",
         "img/p_11389_2_51c15e.webp",
@@ -3715,7 +3928,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 15,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11388_1_25f382.webp",
         "img/p_11388_2_26cc36.webp",
@@ -4297,7 +4510,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11317_1_38a6dc.webp",
         "img/p_11317_2_9500e0.webp",
@@ -4328,7 +4541,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 7,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11316_1_630bfb.webp",
         "img/p_11316_2_4318d6.webp",
@@ -4359,7 +4572,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11315_1_79fd63.webp",
         "img/p_11315_2_dd1d76.webp",
@@ -4540,7 +4753,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 15,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11308_1_30ffba.webp",
         "img/p_11308_2_5fb3a3.webp",
@@ -4569,7 +4782,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 18,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11305_1_21190e.webp",
         "img/p_11305_2_dfb083.webp",
@@ -4598,7 +4811,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 18,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11304_1_6f6b35.webp",
         "img/p_11304_2_315df2.webp",
@@ -4656,7 +4869,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 43,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11301_1_5fb9b3.webp",
         "img/p_11301_2_ba844f.webp",
@@ -4685,7 +4898,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11300_1_25dfe7.webp",
         "img/p_11300_2_9a6258.webp",
@@ -4714,7 +4927,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 62,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11299_1_a0b0f7.webp",
         "img/p_11299_2_4c3509.webp",
@@ -4743,7 +4956,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 12,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11296_1_09c310.webp",
         "img/p_11296_2_d67c2c.webp",
@@ -4772,40 +4985,11 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 118,
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11294_1_3442f1.webp",
         "img/p_11294_2_b1ee69.webp",
         "img/p_11294_3_be547c.webp"
-      ]
-    },
-    {
-      "id": "11293",
-      "sku": "FF-11293",
-      "cat": "succulents",
-      "subcat": "collector_mix",
-      "subcat_en": "Collector Hybrids",
-      "title": "Greenhouse Collector Succulent Specimen",
-      "cn_name": "实生叶插橙梦露缀化大鸡腿",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "Seed-Grown",
-        "WYSIWYG"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 20,
-      "updated": "2026-12-22",
-      "images": [
-        "img/p_11293_1_53aefc.webp",
-        "img/p_11293_2_f51cb1.webp",
-        "img/p_11293_3_0edc75.webp"
       ]
     },
     {
@@ -4830,7 +5014,7 @@
       "status": "listed",
       "price_mode": "inquiry",
       "price_usd": 0,
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11292_1_289779.webp",
         "img/p_11292_2_92ce0a.webp",
@@ -4859,7 +5043,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11291_1_fb442f.webp",
         "img/p_11291_2_b6c93c.webp",
@@ -4888,7 +5072,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11290_1_705516.webp",
         "img/p_11290_2_602834.webp",
@@ -4919,7 +5103,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11289_1_038afb.webp",
         "img/p_11289_2_cd39c6.webp",
@@ -4950,7 +5134,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 18,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11288_1_4364fd.webp",
         "img/p_11288_2_e0c94c.webp",
@@ -4980,7 +5164,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11287_1_2a9eef.webp",
         "img/p_11287_2_1175db.webp",
@@ -5011,7 +5195,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 18,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11286_1_f40f9a.webp",
         "img/p_11286_2_baa513.webp",
@@ -5041,7 +5225,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11285_1_215360.webp",
         "img/p_11285_2_d90fa7.webp",
@@ -5072,7 +5256,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11284_1_b133ef.webp",
         "img/p_11284_2_ee33ed.webp",
@@ -5103,7 +5287,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11283_1_244149.webp",
         "img/p_11283_2_63cb5e.webp",
@@ -5134,7 +5318,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 7,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11282_1_0c6638.webp",
         "img/p_11282_2_8dc9bd.webp",
@@ -5164,7 +5348,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11281_1_c88a79.webp",
         "img/p_11281_2_dd3772.webp",
@@ -5195,7 +5379,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 7,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11280_1_10ed6c.webp",
         "img/p_11280_2_c442c5.webp",
@@ -5226,7 +5410,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11279_1_9574cd.webp",
         "img/p_11279_2_188bd2.webp",
@@ -5257,42 +5441,11 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11278_1_b29b9b.webp",
         "img/p_11278_2_0230a9.webp",
         "img/p_11278_3_4c8dde.webp"
-      ]
-    },
-    {
-      "id": "11277",
-      "sku": "FF-11277",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Collector Haworthia Maughanii",
-      "cn_name": "55丸叶白银锦丨水晶锦丨瓦苇十二卷丨万象锦丨玉扇锦丨冰灯锦丨",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 7.2 cm",
-      "size_cm": "7.2 cm",
-      "traits": [
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window",
-        "7.2 cm"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 113,
-      "updated": "2026-12-23",
-      "images": [
-        "img/p_11277_1_f75755.webp",
-        "img/p_11277_2_83d6fd.webp",
-        "img/p_11277_3_31dd37.webp"
       ]
     },
     {
@@ -5319,7 +5472,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11276_1_61782b.webp",
         "img/p_11276_2_6cffd5.webp",
@@ -5350,7 +5503,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11275_1_702e11.webp",
         "img/p_11275_2_a7a885.webp",
@@ -5381,7 +5534,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 35,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11274_1_801942.webp",
         "img/p_11274_2_a6dc9a.webp",
@@ -5412,7 +5565,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 39,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11273_1_895ff6.webp",
         "img/p_11273_2_a7d101.webp",
@@ -5443,7 +5596,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 39,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11272_1_1ede3c.webp",
         "img/p_11272_2_786fb8.webp",
@@ -5473,7 +5626,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 12,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11271_1_250a3f.webp",
         "img/p_11271_2_3bf40e.webp",
@@ -5503,7 +5656,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11270_1_d5d44a.webp",
         "img/p_11270_2_2fa5dc.webp",
@@ -5533,7 +5686,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11269_1_4f0154.webp",
         "img/p_11269_2_a10dd0.webp",
@@ -5563,7 +5716,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11268_1_6ad7b2.webp",
         "img/p_11268_2_2c256c.webp",
@@ -5593,7 +5746,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11267_1_55ae63.webp",
         "img/p_11267_2_7ff01b.webp",
@@ -5623,7 +5776,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11266_1_224f72.webp",
         "img/p_11266_2_05d37c.webp",
@@ -5654,7 +5807,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 18,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11265_1_5423b9.webp",
         "img/p_11265_2_b3feac.webp",
@@ -5685,7 +5838,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 157,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11264_1_986727.webp",
         "img/p_11264_2_1045e0.webp",
@@ -5716,7 +5869,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 187,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11263_1_d0ad24.webp",
         "img/p_11263_2_9b3205.webp",
@@ -6322,7 +6475,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11239_1_3baebf.webp",
         "img/p_11239_2_c5816d.webp",
@@ -6351,7 +6504,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 79,
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11230_1_d223d1.webp",
         "img/p_11230_2_1803c8.webp",
@@ -6561,7 +6714,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 10,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11221_1_aa8959.webp",
         "img/p_11221_2_48b86d.webp",
@@ -6590,7 +6743,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11220_1_a2078a.webp",
         "img/p_11220_2_163b69.webp",
@@ -6620,7 +6773,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 33,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11219_1_c511c3.webp",
         "img/p_11219_2_a32cd3.webp",
@@ -6650,7 +6803,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 32,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11218_1_cc978f.webp",
         "img/p_11218_2_7cbddb.webp",
@@ -6680,7 +6833,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 32,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11217_1_ce98b3.webp",
         "img/p_11217_2_fde0be.webp",
@@ -6710,7 +6863,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 32,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11216_1_cc1b00.webp",
         "img/p_11216_2_e9b9e6.webp",
@@ -6740,7 +6893,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 30,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11215_1_d664bb.webp",
         "img/p_11215_2_72d7e9.webp",
@@ -6769,7 +6922,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 10,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11209_1_6f7c02.webp",
         "img/p_11209_2_286364.webp",
@@ -6798,7 +6951,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11208_1_b12549.webp",
         "img/p_11208_2_e09107.webp",
@@ -6887,7 +7040,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11204_1_fccbd4.webp",
         "img/p_11204_2_a81af2.webp",
@@ -6918,7 +7071,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11203_1_6f3a4c.webp",
         "img/p_11203_2_4ce9a5.webp",
@@ -6949,7 +7102,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11202_1_393322.webp",
         "img/p_11202_2_7c3436.webp",
@@ -6980,7 +7133,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11201_1_440d5b.webp",
         "img/p_11201_2_a717bc.webp",
@@ -7011,7 +7164,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 44,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11194_1_62f6a9.webp",
         "img/p_11194_2_049251.webp",
@@ -7042,7 +7195,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 66,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11193_1_4feb7c.webp",
         "img/p_11193_2_4cfbc4.webp",
@@ -7073,7 +7226,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 158,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11192_1_3008b7.webp",
         "img/p_11192_2_33ff83.webp",
@@ -7104,7 +7257,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 50,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11191_1_bd7a35.webp",
         "img/p_11191_2_5c327c.webp",
@@ -7135,7 +7288,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 7,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11190_1_80122e.webp",
         "img/p_11190_2_edb489.webp",
@@ -7165,7 +7318,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 22,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11189_1_8300e4.webp",
         "img/p_11189_2_b93c96.webp",
@@ -7196,7 +7349,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 39,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11188_1_b4323c.webp",
         "img/p_11188_2_41584b.webp",
@@ -7227,7 +7380,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11187_1_bf1d97.webp",
         "img/p_11187_2_020293.webp",
@@ -7257,7 +7410,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 22,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11186_1_c2528c.webp",
         "img/p_11186_2_23e02f.webp",
@@ -7288,7 +7441,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 22,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11185_1_80e8be.webp",
         "img/p_11185_2_e9f864.webp",
@@ -7319,7 +7472,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 24,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11184_1_842ff2.webp",
         "img/p_11184_2_bbf27d.webp",
@@ -7350,7 +7503,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 43,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11183_1_bb68a3.webp",
         "img/p_11183_2_1f92a4.webp",
@@ -7381,7 +7534,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 128,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11182_1_d9defa.webp",
         "img/p_11182_2_04b5b9.webp",
@@ -7412,7 +7565,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11181_1_2b26b1.webp",
         "img/p_11181_2_4e2b01.webp",
@@ -7443,7 +7596,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11180_1_d7fde9.webp",
         "img/p_11180_2_1851c0.webp",
@@ -7474,7 +7627,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 34,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11179_1_16f79b.webp",
         "img/p_11179_2_894db3.webp",
@@ -7504,7 +7657,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 456,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11178_1_9108a2.webp",
         "img/p_11178_2_47e746.webp",
@@ -7535,7 +7688,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 43,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11177_1_722f89.webp",
         "img/p_11177_2_90f077.webp",
@@ -7565,7 +7718,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 34,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11176_1_36736e.webp",
         "img/p_11176_2_d84ced.webp",
@@ -7596,7 +7749,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 29,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11175_1_f64318.webp",
         "img/p_11175_2_9a3414.webp",
@@ -7627,7 +7780,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11174_1_0a8b75.webp",
         "img/p_11174_2_c3cf18.webp",
@@ -7658,7 +7811,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 12,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11173_1_8459ab.webp",
         "img/p_11173_2_0a58c2.webp",
@@ -7687,7 +7840,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 18,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11159_1_187997.webp",
         "img/p_11159_2_121d2e.webp"
@@ -7715,7 +7868,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11158_1_2cf702.webp",
         "img/p_11158_2_bf4cbe.webp"
@@ -7745,7 +7898,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11156_1_1b86ae.webp",
         "img/p_11156_2_d3b289.webp",
@@ -7776,7 +7929,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 21,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11154_1_fa0a8f.webp",
         "img/p_11154_2_9ac8e1.webp",
@@ -7807,7 +7960,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 18,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11151_1_46631b.webp",
         "img/p_11151_2_056c15.webp",
@@ -7838,7 +7991,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 18,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11150_1_3b33cb.webp",
         "img/p_11150_2_5e5911.webp",
@@ -7869,7 +8022,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11149_1_42a52b.webp",
         "img/p_11149_2_36840f.webp",
@@ -7900,7 +8053,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 18,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11147_1_07e96d.webp",
         "img/p_11147_2_7ad381.webp",
@@ -7931,7 +8084,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11144_1_93631b.webp",
         "img/p_11144_2_60d2b5.webp",
@@ -7962,7 +8115,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 21,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11143_1_d587fa.webp",
         "img/p_11143_2_c018a4.webp",
@@ -7993,7 +8146,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11142_1_bc52da.webp",
         "img/p_11142_2_6b1cd7.webp",
@@ -8024,7 +8177,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 18,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11141_1_0e7ddd.webp",
         "img/p_11141_2_b5dbd4.webp",
@@ -8055,7 +8208,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 10,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11139_1_6d1bbe.webp",
         "img/p_11139_2_fa3954.webp",
@@ -8086,7 +8239,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 10,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11135_1_ccfc39.webp",
         "img/p_11135_2_ea90a2.webp",
@@ -8117,7 +8270,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11134_1_eecd84.webp",
         "img/p_11134_2_6fa856.webp",
@@ -8148,7 +8301,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 35,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11133_1_d1e063.webp",
         "img/p_11133_2_37b95a.webp",
@@ -8179,7 +8332,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 74,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11132_1_17bfdc.webp",
         "img/p_11132_2_ff9cba.webp",
@@ -8210,7 +8363,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 307,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11131_1_4907ac.webp",
         "img/p_11131_2_d13d18.webp",
@@ -8241,7 +8394,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 61,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11129_1_06fa71.webp",
         "img/p_11129_2_b9d287.webp",
@@ -8272,7 +8425,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 50,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11128_1_31f2a2.webp",
         "img/p_11128_2_53588f.webp",
@@ -8303,7 +8456,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 157,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11127_1_657b3d.webp",
         "img/p_11127_2_2220ff.webp",
@@ -8334,7 +8487,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 113,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11126_1_566f18.webp",
         "img/p_11126_2_c0cc73.webp",
@@ -9379,7 +9532,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11066_1_609f82.webp",
         "img/p_11066_2_b028a7.webp"
@@ -9407,7 +9560,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 47,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11065_1_158903.webp",
         "img/p_11065_2_20ebf7.webp",
@@ -9538,130 +9691,6 @@
       ]
     },
     {
-      "id": "11058",
-      "sku": "FF-11058",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Collector Haworthia Maughanii",
-      "cn_name": "615号大叶楼兰玉露锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 5.6 cm",
-      "size_cm": "5.6 cm",
-      "traits": [
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window",
-        "5.6 cm"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 14,
-      "updated": "2026-12-23",
-      "images": [
-        "img/p_11058_1_d4e50e.webp",
-        "img/p_11058_2_68ecbb.webp",
-        "img/p_11058_3_486e38.webp"
-      ]
-    },
-    {
-      "id": "11057",
-      "sku": "FF-11057",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Collector Haworthia Maughanii",
-      "cn_name": "647号魔刺玉露锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨万象",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 4.6 cm",
-      "size_cm": "4.6 cm",
-      "traits": [
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window",
-        "4.6 cm"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 10,
-      "updated": "2026-12-23",
-      "images": [
-        "img/p_11057_1_ee7502.webp",
-        "img/p_11057_2_0da147.webp",
-        "img/p_11057_3_6eb3d2.webp"
-      ]
-    },
-    {
-      "id": "11056",
-      "sku": "FF-11056",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Collector Haworthia Maughanii",
-      "cn_name": "606号丘比特克锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨万象",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 4.8 cm",
-      "size_cm": "4.8 cm",
-      "traits": [
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window",
-        "4.8 cm"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 9,
-      "updated": "2026-12-23",
-      "images": [
-        "img/p_11056_1_2aad3f.webp",
-        "img/p_11056_2_6ad150.webp",
-        "img/p_11056_3_df6913.webp"
-      ]
-    },
-    {
-      "id": "11055",
-      "sku": "FF-11055",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Collector Haworthia Maughanii",
-      "cn_name": "787号网纹克锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨万象锦",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 6.1 cm",
-      "size_cm": "6.1 cm",
-      "traits": [
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window",
-        "6.1 cm"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 18,
-      "updated": "2026-12-23",
-      "images": [
-        "img/p_11055_1_52a207.webp",
-        "img/p_11055_2_39172f.webp",
-        "img/p_11055_3_311ebe.webp"
-      ]
-    },
-    {
       "id": "11046",
       "sku": "FF-11046",
       "cat": "caudex",
@@ -9683,7 +9712,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11046_1_f93b39.webp",
         "img/p_11046_2_8bb269.webp",
@@ -9712,7 +9741,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11045_1_10701d.webp",
         "img/p_11045_2_2fec35.webp",
@@ -9741,7 +9770,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11033_1_02c632.webp",
         "img/p_11033_2_36e4cf.webp",
@@ -9770,7 +9799,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 62,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11032_1_e843c5.webp",
         "img/p_11032_2_6b007f.webp",
@@ -9799,7 +9828,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 14,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11024_1_ee0ea6.webp",
         "img/p_11024_2_be688d.webp",
@@ -9828,7 +9857,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11022_1_2992ba.webp",
         "img/p_11022_2_333cd2.webp",
@@ -9857,7 +9886,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 12,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11021_1_af90aa.webp",
         "img/p_11021_2_4d4c84.webp",
@@ -9886,7 +9915,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11020_1_7acb14.webp",
         "img/p_11020_2_bb8eea.webp",
@@ -9915,7 +9944,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11015_1_3e4ad0.webp",
         "img/p_11015_2_80b351.webp",
@@ -9944,7 +9973,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 30,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11014_1_2f874e.webp",
         "img/p_11014_2_750b61.webp"
@@ -10001,7 +10030,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 43,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_11005_1_1f46a8.webp",
         "img/p_11005_2_73fb4a.webp",
@@ -10030,7 +10059,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 28,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10965_1_866d98.webp",
         "img/p_10965_2_a3b94c.webp",
@@ -10088,7 +10117,7 @@
       "status": "listed",
       "price_mode": "inquiry",
       "price_usd": 0,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10957_1_d4e0e6.webp",
         "img/p_10957_2_ffcfa0.webp",
@@ -10118,7 +10147,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 176,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10956_1_f0a5c5.webp",
         "img/p_10956_2_703349.webp",
@@ -10147,7 +10176,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 22,
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10954_1_13e362.webp",
         "img/p_10954_2_71a1c4.webp",
@@ -10176,7 +10205,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 22,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10940_1_35c145.webp",
         "img/p_10940_2_0b3e5f.webp",
@@ -10205,7 +10234,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 22,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10939_1_69281c.webp",
         "img/p_10939_2_16bcab.webp"
@@ -10403,7 +10432,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10901_1_2a99f6.webp",
         "img/p_10901_2_3c0704.webp",
@@ -10432,7 +10461,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10876_1_e7d2e2.webp",
         "img/p_10876_2_3155db.webp",
@@ -10461,7 +10490,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10875_1_84d56f.webp",
         "img/p_10875_2_1f2644.webp",
@@ -10490,7 +10519,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 15,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10869_1_a589fe.webp",
         "img/p_10869_2_157bed.webp",
@@ -10519,7 +10548,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 12,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10868_1_5e4dbf.webp",
         "img/p_10868_2_b3f169.webp",
@@ -10548,7 +10577,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 35,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10867_1_cc69b2.webp",
         "img/p_10867_2_fcbd27.webp",
@@ -10577,7 +10606,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 101,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10866_1_f2696a.webp",
         "img/p_10866_2_b6baa1.webp",
@@ -10607,7 +10636,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 43,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10865_1_48c24c.webp",
         "img/p_10865_2_886682.webp",
@@ -10636,7 +10665,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10834_1_bb8bb5.webp",
         "img/p_10834_2_1ce921.webp",
@@ -10665,7 +10694,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10831_1_cf3a7f.webp",
         "img/p_10831_2_b11ff0.webp",
@@ -10694,7 +10723,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10828_1_dcd839.webp",
         "img/p_10828_2_909ec4.webp",
@@ -10723,7 +10752,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 10,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10827_1_ad8fc3.webp",
         "img/p_10827_2_d0cd78.webp",
@@ -10752,7 +10781,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 232,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10826_1_5f3293.webp",
         "img/p_10826_2_52116b.webp",
@@ -10810,7 +10839,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 43,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10814_1_ea5e86.webp",
         "img/p_10814_2_37ff35.webp",
@@ -10868,7 +10897,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 43,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10724_1_9ff4da.webp",
         "img/p_10724_2_d1cdbd.webp",
@@ -10897,7 +10926,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 101,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10700_1_852625.webp",
         "img/p_10700_2_36ed21.webp",
@@ -10926,7 +10955,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 20,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10691_1_d771bb.webp",
         "img/p_10691_2_f29f9c.webp",
@@ -10955,7 +10984,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 17,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10690_1_76b5fa.webp",
         "img/p_10690_2_9c106a.webp",
@@ -10984,7 +11013,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 18,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10689_1_665e86.webp",
         "img/p_10689_2_c4669c.webp",
@@ -11013,7 +11042,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 36,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10688_1_985a01.webp",
         "img/p_10688_2_6f346e.webp",
@@ -11042,7 +11071,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 70,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10685_1_adf8e6.webp",
         "img/p_10685_2_a176dc.webp"
@@ -11070,7 +11099,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 28,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10676_1_31f188.webp",
         "img/p_10676_2_e5a2e8.webp",
@@ -11099,7 +11128,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 17,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10675_1_d54d58.webp",
         "img/p_10675_2_806d32.webp",
@@ -11128,7 +11157,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 20,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10673_1_8979e8.webp",
         "img/p_10673_2_d39b1d.webp",
@@ -11157,7 +11186,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 55,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10663_1_3e6d2a.webp",
         "img/p_10663_2_5411a6.webp",
@@ -11215,7 +11244,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 62,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10617_1_ea9a0e.webp",
         "img/p_10617_2_206ba0.webp",
@@ -11302,7 +11331,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 22,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10517_1_199259.webp",
         "img/p_10517_2_84645e.webp",
@@ -11388,7 +11417,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 62,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10484_1_81a7c3.webp",
         "img/p_10484_2_fdff18.webp",
@@ -11473,7 +11502,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 12,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10461_1_641b19.webp",
         "img/p_10461_2_b25b76.webp",
@@ -11558,7 +11587,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 28,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10385_1_2c1b35.webp",
         "img/p_10385_2_aeb13d.webp",
@@ -11587,7 +11616,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 20,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10384_1_0516ba.webp",
         "img/p_10384_2_cc70c2.webp",
@@ -11616,7 +11645,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10383_1_e84348.webp",
         "img/p_10383_2_d29517.webp",
@@ -11645,7 +11674,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 36,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10382_1_ae97da.webp",
         "img/p_10382_2_a5d4a4.webp",
@@ -11674,7 +11703,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10294_1_a66363.webp",
         "img/p_10294_2_e272a2.webp",
@@ -11703,7 +11732,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10291_1_a7af2b.webp",
         "img/p_10291_2_d2b1b7.webp",
@@ -11732,7 +11761,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 33,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10273_1_01342e.webp",
         "img/p_10273_2_7c1249.webp",
@@ -11761,7 +11790,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10272_1_128b19.webp",
         "img/p_10272_2_a466cf.webp",
@@ -11790,7 +11819,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 28,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10271_1_83fd1f.webp",
         "img/p_10271_2_33f022.webp",
@@ -11848,7 +11877,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10093_1_6d8fd6.webp",
         "img/p_10093_2_96f559.webp",
@@ -11877,7 +11906,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 13,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10092_1_254fd7.webp",
         "img/p_10092_2_69c253.webp",
@@ -11906,7 +11935,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 28,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10049_1_ab2f15.webp",
         "img/p_10049_2_b13c10.webp",
@@ -11935,7 +11964,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 28,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10048_1_71ffb6.webp",
         "img/p_10048_2_28e6bb.webp",
@@ -11965,7 +11994,7 @@
       "status": "listed",
       "price_mode": "inquiry",
       "price_usd": 0,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10021_1_21f485.webp",
         "img/p_10021_2_2203aa.webp",
@@ -11994,7 +12023,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 60,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10008_1_2c6ec3.webp",
         "img/p_10008_2_d79163.webp",
@@ -12023,39 +12052,11 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 79,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_10007_1_3d57cf.webp",
         "img/p_10007_2_9eba73.webp",
         "img/p_10007_3_cb96fa.webp"
-      ]
-    },
-    {
-      "id": "10005",
-      "sku": "FF-10005",
-      "cat": "succulents",
-      "subcat": "collector_mix",
-      "subcat_en": "Collector Hybrids",
-      "title": "Greenhouse Collector Succulent Specimen",
-      "cn_name": "老桩砂糖酢浆草有量有价标价为零售价",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "CITES-Free"
-      ],
-      "wysiwyg": false,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 13,
-      "updated": "2026-12-23",
-      "images": [
-        "img/p_10005_1_306cf4.webp",
-        "img/p_10005_2_1d1f4f.webp",
-        "img/p_10005_3_d83e2b.webp"
       ]
     },
     {
@@ -12080,7 +12081,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 28,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9517_1_dca82c.webp",
         "img/p_9517_2_8555ef.webp",
@@ -12109,7 +12110,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 29,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "images": [
         "img/p_9088_1_e1561f.webp",
         "img/p_9088_2_520a7b.webp",
