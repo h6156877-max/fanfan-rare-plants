@@ -1,7 +1,7 @@
 {
   "brand": "Fanfan Rare Plants",
   "version": "2.0",
-  "generated_at": "2026-12-30 21:01",
+  "generated_at": "2026-12-31 09:02",
   "whatsapp_base": "https://wa.me/8617276619576",
   "whatsapp_display": "+86 172 7661 9576",
   "tiktok_handle": "@hua.liu91",
@@ -204,8 +204,8 @@
     "haworthia": 164,
     "lithops": 48,
     "caudex": 100,
-    "succulents": 42,
-    "planters": 17,
+    "succulents": 41,
+    "planters": 18,
     "bundles": 29
   },
   "items": [
@@ -233,7 +233,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 49,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/c_POT-8583_1_1130c7.webp",
         "img/c_POT-8583_2_0c5198.webp",
@@ -264,7 +264,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 16,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/c_POT-2506_1_c3fc09.webp",
         "img/c_POT-2506_2_2cdfd8.webp",
@@ -295,7 +295,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/c_POT-2397_1_306196.webp",
         "img/c_POT-2397_2_973bb9.webp",
@@ -326,10 +326,38 @@
       "status": "listed",
       "price_mode": "inquiry",
       "price_usd": 0,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/c_C-WHOLESALE-20_1_28dd59.webp",
         "img/c_C-WHOLESALE-20_2_6169e2.webp"
+      ]
+    },
+    {
+      "id": "12493",
+      "sku": "FF-12493",
+      "cat": "planters",
+      "subcat": "ceramic_pot",
+      "subcat_en": "Handmade Pots",
+      "title": "Artisan Handmade Ceramic Succulent Planter",
+      "cn_name": "矮桩象足漆树，肚子2.3cm，状态良好，适合新手阳台养护，皮",
+      "subtitle": "Zero plant quarantine required · Protective foam-wrapped ceramic shipping · Approx. 2.3 cm",
+      "size_cm": "2.3 cm",
+      "traits": [
+        "WYSIWYG",
+        "2.3 cm"
+      ],
+      "wysiwyg": true,
+      "variegated": false,
+      "no_phyto": true,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 20,
+      "updated": "2026-12-30",
+      "images": [
+        "img/p_12493_1_067fd7.webp",
+        "img/p_12493_2_59e850.webp"
       ]
     },
     {
@@ -563,7 +591,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 15,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/c_POT-2512_1_926404.webp",
         "img/c_POT-2512_2_b0cdeb.webp",
@@ -594,7 +622,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/c_POT-2509_1_79742c.webp",
         "img/c_POT-2509_2_e9a3b8.webp",
@@ -625,7 +653,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 19,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/c_POT-2510_1_d2bfd8.webp",
         "img/c_POT-2510_2_02e242.webp",
@@ -656,7 +684,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 19,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/c_POT-2514_1_881b05.webp",
         "img/c_POT-2514_2_a58daa.webp",
@@ -687,7 +715,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 19,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/c_POT-2513_1_9455e4.webp",
         "img/c_POT-2513_2_39c090.webp",
@@ -718,7 +746,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 18,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/c_POT-2508_1_efbf82.webp",
         "img/c_POT-2508_2_1ba65d.webp",
@@ -749,7 +777,7 @@
       "status": "listed",
       "price_mode": "fixed",
       "price_usd": 18,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/c_POT-2396_1_95655c.webp",
         "img/c_POT-2396_2_5515c0.webp",
@@ -2025,7 +2053,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_9077_1_7d67fd.webp",
         "img/p_9077_2_b09312.webp",
@@ -2054,7 +2082,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 10,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_9075_1_771277.webp",
         "img/p_9075_2_f4c510.webp",
@@ -2440,7 +2468,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_10519_1_a6e6a4.webp",
         "img/p_10519_2_948725.webp",
@@ -2558,7 +2586,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_10105_1_a4ea90.webp",
         "img/p_10105_2_aedab2.webp"
@@ -2587,7 +2615,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 11,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_10104_1_e5f1b6.webp",
         "img/p_10104_2_c3bb18.webp"
@@ -2768,7 +2796,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 19,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_9078_1_5de093.webp",
         "img/p_9078_2_fb7306.webp",
@@ -2829,7 +2857,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_9066_1_2b9cfa.webp",
         "img/p_9066_2_1d6f2e.webp",
@@ -2859,7 +2887,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 26,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_9065_1_3618bf.webp",
         "img/p_9065_2_975c72.webp",
@@ -2984,6 +3012,66 @@
         "img/p_157_1_4778f7.webp",
         "img/p_157_2_d01e39.webp",
         "img/p_157_3_ec9f77.webp"
+      ]
+    },
+    {
+      "id": "12521",
+      "sku": "FF-12521",
+      "cat": "caudex",
+      "subcat": "rare_caudex",
+      "subcat_en": "Rare Caudex",
+      "title": "Nursery-Grown Rare Caudex Specimen",
+      "cn_name": "旋炳洋葵 块根植物 实生小苗 一物一拍 状态好 皮实好养 脱",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG"
+      ],
+      "wysiwyg": true,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 28,
+      "updated": "2026-12-30",
+      "images": [
+        "img/p_12521_1_fdfa26.webp",
+        "img/p_12521_2_dd6fff.webp",
+        "img/p_12521_3_46a446.webp"
+      ]
+    },
+    {
+      "id": "12520",
+      "sku": "FF-12520",
+      "cat": "caudex",
+      "subcat": "rare_caudex",
+      "subcat_en": "Rare Caudex",
+      "title": "Nursery-Grown Rare Caudex Specimen",
+      "cn_name": "白象奇峰锦 Tylecodon pearsonii 块根植物",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG",
+        "Variegated",
+        "Multi-Head"
+      ],
+      "wysiwyg": true,
+      "variegated": true,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 176,
+      "updated": "2026-12-30",
+      "images": [
+        "img/p_12520_1_d51e7f.webp",
+        "img/p_12520_2_c845b3.webp",
+        "img/p_12520_3_858ddb.webp"
       ]
     },
     {
@@ -5413,7 +5501,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 8,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_11941_1_863e1e.webp",
         "img/p_11941_2_96953b.webp",
@@ -5479,37 +5567,6 @@
         "img/p_11939_1_e6bd75.webp",
         "img/p_11939_2_0e537e.webp",
         "img/p_11939_3_dd6856.webp"
-      ]
-    },
-    {
-      "id": "11937",
-      "sku": "FF-11937",
-      "cat": "haworthia",
-      "subcat": "variegated",
-      "subcat_en": "Variegated",
-      "title": "Variegated Collector Haworthia Maughanii",
-      "cn_name": "565号毛玉露锦| 一物一拍 | 玉露锦丨瓦苇十二卷丨万象锦",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 4.4 cm",
-      "size_cm": "4.4 cm",
-      "traits": [
-        "WYSIWYG",
-        "Variegated",
-        "Crystal Window",
-        "Dense Cilia"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 7,
-      "updated": "2026-12-30",
-      "images": [
-        "img/p_11937_1_1400d3.webp",
-        "img/p_11937_2_1f34cd.webp",
-        "img/p_11937_3_581ea8.webp"
       ]
     },
     {
@@ -9598,6 +9655,35 @@
       ]
     },
     {
+      "id": "11764",
+      "sku": "FF-11764",
+      "cat": "haworthia",
+      "subcat": "cooperi",
+      "subcat_en": "Cooperi (Crystal)",
+      "title": "Rare Collector Haworthia Specimen",
+      "cn_name": "硬叶十二卷，实生黑王杂原始种，出一个侧芽48，很不错，值得推",
+      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
+      "size_cm": "",
+      "traits": [
+        "Seed-Grown",
+        "WYSIWYG"
+      ],
+      "wysiwyg": true,
+      "variegated": false,
+      "no_phyto": false,
+      "moq": 1,
+      "featured": false,
+      "status": "listed",
+      "price_mode": "auto",
+      "price_usd": 11,
+      "updated": "2026-12-30",
+      "images": [
+        "img/p_11764_1_56ccaa.webp",
+        "img/p_11764_2_f11e1e.webp",
+        "img/p_11764_3_cf1e96.webp"
+      ]
+    },
+    {
       "id": "11706",
       "sku": "FF-11706",
       "cat": "succulents",
@@ -10791,7 +10877,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 22,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_11540_1_2a376b.webp",
         "img/p_11540_2_2f9b9e.webp",
@@ -10821,7 +10907,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 34,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_11538_1_71bb81.webp",
         "img/p_11538_2_76bd97.webp",
@@ -10850,7 +10936,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 72,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_11536_1_eb9d2a.webp",
         "img/p_11536_2_676471.webp",
@@ -10879,7 +10965,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 322,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_11535_1_ba46cb.webp",
         "img/p_11535_2_858903.webp",
@@ -10976,64 +11062,6 @@
       ]
     },
     {
-      "id": "11531",
-      "sku": "FF-11531",
-      "cat": "caudex",
-      "subcat": "rare_caudex",
-      "subcat_en": "Rare Caudex",
-      "title": "Nursery-Grown Rare Caudex Specimen",
-      "cn_name": "开普敦厚敦菊 块根多肉 一物一拍 产地直出 大肚子圆鼓饱满",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "WYSIWYG",
-        "CITES-Free"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 54,
-      "updated": "2026-12-30",
-      "images": [
-        "img/p_11531_1_a9dd3d.webp",
-        "img/p_11531_2_5053a5.webp",
-        "img/p_11531_3_d473d9.webp"
-      ]
-    },
-    {
-      "id": "11529",
-      "sku": "FF-11529",
-      "cat": "caudex",
-      "subcat": "rare_caudex",
-      "subcat_en": "Rare Caudex",
-      "title": "Nursery-Grown Rare Caudex Specimen",
-      "cn_name": "泰国龙甲龟 块根网红植物 一物一拍 球径将近9公分左右 带盆",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate · Approx. 9 cm",
-      "size_cm": "9 cm",
-      "traits": [
-        "WYSIWYG",
-        "9 cm"
-      ],
-      "wysiwyg": true,
-      "variegated": false,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 62,
-      "updated": "2026-12-30",
-      "images": [
-        "img/p_11529_1_65d8f8.webp",
-        "img/p_11529_2_296cea.webp",
-        "img/p_11529_3_34f925.webp"
-      ]
-    },
-    {
       "id": "11455",
       "sku": "FF-11455",
       "cat": "succulents",
@@ -11055,7 +11083,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 9,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_11455_1_06cd6b.webp",
         "img/p_11455_2_25eaca.webp",
@@ -11721,7 +11749,7 @@
       "status": "listed",
       "price_mode": "auto",
       "price_usd": 12,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "images": [
         "img/p_11296_1_09c310.webp",
         "img/p_11296_2_d67c2c.webp",
@@ -11871,35 +11899,6 @@
         "img/p_11251_1_e332e1.webp",
         "img/p_11251_2_b6bf6d.webp",
         "img/p_11251_3_cce347.webp"
-      ]
-    },
-    {
-      "id": "11230",
-      "sku": "FF-11230",
-      "cat": "succulents",
-      "subcat": "collector_mix",
-      "subcat_en": "Collector Hybrids",
-      "title": "Rare Pelargonium Succulent Specimen",
-      "cn_name": "很美的一颗基因不错的羽叶洋葵锦叶心锦完美",
-      "subtitle": "100% nursery-grown in our 20-acre China greenhouse · Bare-root with official Phytosanitary Certificate",
-      "size_cm": "",
-      "traits": [
-        "WYSIWYG",
-        "Variegated"
-      ],
-      "wysiwyg": true,
-      "variegated": true,
-      "no_phyto": false,
-      "moq": 1,
-      "featured": false,
-      "status": "listed",
-      "price_mode": "auto",
-      "price_usd": 79,
-      "updated": "2026-12-24",
-      "images": [
-        "img/p_11230_1_d223d1.webp",
-        "img/p_11230_2_1803c8.webp",
-        "img/p_11230_3_ad9820.webp"
       ]
     },
     {
